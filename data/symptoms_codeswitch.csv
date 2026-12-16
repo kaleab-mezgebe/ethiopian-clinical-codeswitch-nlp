@@ -1,0 +1,361 @@
+id,raw_text,language_mix,normalized_symptoms,urgency
+1,ቀሊል ንቑጽ ቆርበት ኣለኒ ግን ደሓን እየ,ti,dry_skin,Routine
+2,ንኽልተ መዓልቲ ንእሽቶ headache ይስምዓኒ ኣሎ,ti-en,headache,Routine
+3,qelil headache aleni gin dehan eye,latin-ti-en,headache,Routine
+4,ቀላል ማሳከክ አለብኝ ለሁለት ቀን,am-en,itching,Routine
+5,qelal cough alebign lehulet qen,latin-am-en,cough,Routine
+6,mild dry skin for two days without fever,en,fever|dry_skin,Routine
+7,patient reports slight dry skin and tiredness,en,fatigue|dry_skin,Routine
+8,ንእሽቶ dry skin እና ድኻም ይስምዓኒ,ti-en,fatigue|dry_skin,Routine
+9,nishto dikam ena dikam yisemani,latin-ti-en,fatigue,Routine
+10,ትንሽ headache እና ድካም አለብኝ,am-en,headache|fatigue,Routine
+11,tinish sal ena dekam alebign,latin-am-en,fatigue|cough,Routine
+12,occasional mild itching since yesterday morning,en,itching,Routine
+13,ቀሊል ጉሮሮ ቃንዛ ኣለኒ ግን ደሓን እየ,ti,sore_throat,Routine
+14,ንኽልተ መዓልቲ ንእሽቶ headache ይስምዓኒ ኣሎ,ti-en,headache,Routine
+15,qelil guroro qanza aleni gin dehan eye,latin-ti-en,sore_throat,Routine
+16,ቀላል sore throat አለብኝ ለሁለት ቀን,am-en,sore_throat,Routine
+17,qelal headache alebign lehulet qen,latin-am-en,headache,Routine
+18,mild headache for two days without fever,en,fever|headache,Routine
+19,patient reports slight headache and tiredness,en,headache|fatigue,Routine
+20,ንእሽቶ dry skin እና ድኻም ይስምዓኒ,ti-en,fatigue|dry_skin,Routine
+21,nishto dry skin ena dikam yisemani,latin-ti-en,fatigue|dry_skin,Routine
+22,ትንሽ fatigue እና ድካም አለብኝ,am-en,fatigue,Routine
+23,tinish ras mitat ena dekam alebign,latin-am-en,headache|fatigue,Routine
+24,occasional headache since yesterday morning,en,headache,Routine
+25,ቀሊል ጉሮሮ ቃንዛ ኣለኒ ግን ደሓን እየ,ti,sore_throat,Routine
+26,ንኽልተ መዓልቲ ንእሽቶ dry skin ይስምዓኒ ኣሎ,ti-en,dry_skin,Routine
+27,qelil dikam aleni gin dehan eye,latin-ti-en,fatigue,Routine
+28,ቀላል ማሳከክ አለብኝ ለሁለት ቀን,am-en,itching,Routine
+29,qelal sal alebign lehulet qen,latin-am-en,cough,Routine
+30,mild fatigue for two days without fever,en,fever|fatigue,Routine
+31,patient reports slight sore throat and tiredness,en,fatigue|sore_throat,Routine
+32,ንእሽቶ dry skin እና ድኻም ይስምዓኒ,ti-en,fatigue|dry_skin,Routine
+33,nishto sore throat ena dikam yisemani,latin-ti-en,fatigue|sore_throat,Routine
+34,ትንሽ fatigue እና ድካም አለብኝ,am-en,fatigue,Routine
+35,tinish cough ena dekam alebign,latin-am-en,fatigue|cough,Routine
+36,occasional headache since yesterday morning,en,headache,Routine
+37,ቀሊል dry skin ኣለኒ ግን ደሓን እየ,ti,dry_skin,Routine
+38,ንኽልተ መዓልቲ ንእሽቶ itching ይስምዓኒ ኣሎ,ti-en,itching,Routine
+39,qelil sore throat aleni gin dehan eye,latin-ti-en,sore_throat,Routine
+40,ቀላል cough አለብኝ ለሁለት ቀን,am-en,cough,Routine
+41,qelal cough alebign lehulet qen,latin-am-en,cough,Routine
+42,mild dry skin for two days without fever,en,fever|dry_skin,Routine
+43,patient reports slight dry skin and tiredness,en,fatigue|dry_skin,Routine
+44,ንእሽቶ cough እና ድኻም ይስምዓኒ,ti-en,fatigue|cough,Routine
+45,nishto headache ena dikam yisemani,latin-ti-en,headache|fatigue,Routine
+46,ትንሽ headache እና ድካም አለብኝ,am-en,headache|fatigue,Routine
+47,tinish sore throat ena dekam alebign,latin-am-en,fatigue|sore_throat,Routine
+48,occasional headache since yesterday morning,en,headache,Routine
+49,ቀሊል ሰዓል ኣለኒ ግን ደሓን እየ,ti,cough,Routine
+50,ንኽልተ መዓልቲ ንእሽቶ cough ይስምዓኒ ኣሎ,ti-en,cough,Routine
+51,qelil guroro qanza aleni gin dehan eye,latin-ti-en,sore_throat,Routine
+52,ቀላል cough አለብኝ ለሁለት ቀን,am-en,cough,Routine
+53,qelal headache alebign lehulet qen,latin-am-en,headache,Routine
+54,mild mild itching for two days without fever,en,itching|fever,Routine
+55,patient reports slight sore throat and tiredness,en,fatigue|sore_throat,Routine
+56,ንእሽቶ fatigue እና ድኻም ይስምዓኒ,ti-en,fatigue,Routine
+57,nishto headache ena dikam yisemani,latin-ti-en,headache|fatigue,Routine
+58,ትንሽ sore throat እና ድካም አለብኝ,am-en,fatigue|sore_throat,Routine
+59,tinish headache ena dekam alebign,latin-am-en,headache|fatigue,Routine
+60,occasional fatigue since yesterday morning,en,fatigue,Routine
+61,ቀሊል ሰዓል ኣለኒ ግን ደሓን እየ,ti,cough,Routine
+62,ንኽልተ መዓልቲ ንእሽቶ itching ይስምዓኒ ኣሎ,ti-en,itching,Routine
+63,qelil guroro qanza aleni gin dehan eye,latin-ti-en,sore_throat,Routine
+64,ቀላል cough አለብኝ ለሁለት ቀን,am-en,cough,Routine
+65,qelal ras mitat alebign lehulet qen,latin-am-en,headache,Routine
+66,mild dry skin for two days without fever,en,fever|dry_skin,Routine
+67,patient reports slight mild itching and tiredness,en,itching|fatigue,Routine
+68,ንእሽቶ headache እና ድኻም ይስምዓኒ,ti-en,headache|fatigue,Routine
+69,nishto headache ena dikam yisemani,latin-ti-en,headache|fatigue,Routine
+70,ትንሽ ማሳከክ እና ድካም አለብኝ,am-en,itching|fatigue,Routine
+71,tinish dry skin ena dekam alebign,latin-am-en,fatigue|dry_skin,Routine
+72,occasional cough since yesterday morning,en,cough,Routine
+73,ቀሊል headache ኣለኒ ግን ደሓን እየ,ti,headache,Routine
+74,ንኽልተ መዓልቲ ንእሽቶ dry skin ይስምዓኒ ኣሎ,ti-en,dry_skin,Routine
+75,qelil headache aleni gin dehan eye,latin-ti-en,headache,Routine
+76,ቀላል sore throat አለብኝ ለሁለት ቀን,am-en,sore_throat,Routine
+77,qelal cough alebign lehulet qen,latin-am-en,cough,Routine
+78,mild sore throat for two days without fever,en,fever|sore_throat,Routine
+79,patient reports slight mild itching and tiredness,en,itching|fatigue,Routine
+80,ንእሽቶ cough እና ድኻም ይስምዓኒ,ti-en,fatigue|cough,Routine
+81,nishto dry skin ena dikam yisemani,latin-ti-en,fatigue|dry_skin,Routine
+82,ትንሽ cough እና ድካም አለብኝ,am-en,fatigue|cough,Routine
+83,tinish cough ena dekam alebign,latin-am-en,fatigue|cough,Routine
+84,occasional dry skin since yesterday morning,en,dry_skin,Routine
+85,ቀሊል ንቑጽ ቆርበት ኣለኒ ግን ደሓን እየ,ti,dry_skin,Routine
+86,ንኽልተ መዓልቲ ንእሽቶ cough ይስምዓኒ ኣሎ,ti-en,cough,Routine
+87,qelil dikam aleni gin dehan eye,latin-ti-en,fatigue,Routine
+88,ቀላል ማሳከክ አለብኝ ለሁለት ቀን,am-en,itching,Routine
+89,qelal sal alebign lehulet qen,latin-am-en,cough,Routine
+90,mild headache for two days without fever,en,fever|headache,Routine
+91,patient reports slight fatigue and tiredness,en,fatigue,Routine
+92,ንእሽቶ itching እና ድኻም ይስምዓኒ,ti-en,itching|fatigue,Routine
+93,nishto dry skin ena dikam yisemani,latin-ti-en,fatigue|dry_skin,Routine
+94,ትንሽ fatigue እና ድካም አለብኝ,am-en,fatigue,Routine
+95,tinish sal ena dekam alebign,latin-am-en,fatigue|cough,Routine
+96,occasional dry skin since yesterday morning,en,dry_skin,Routine
+97,ቀሊል dry skin ኣለኒ ግን ደሓን እየ,ti,dry_skin,Routine
+98,ንኽልተ መዓልቲ ንእሽቶ sore throat ይስምዓኒ ኣሎ,ti-en,sore_throat,Routine
+99,qelil sore throat aleni gin dehan eye,latin-ti-en,sore_throat,Routine
+100,ቀላል cough አለብኝ ለሁለት ቀን,am-en,cough,Routine
+101,qelal sal alebign lehulet qen,latin-am-en,cough,Routine
+102,mild mild itching for two days without fever,en,itching|fever,Routine
+103,patient reports slight fatigue and tiredness,en,fatigue,Routine
+104,ንእሽቶ dry skin እና ድኻም ይስምዓኒ,ti-en,fatigue|dry_skin,Routine
+105,nishto dikam ena dikam yisemani,latin-ti-en,fatigue,Routine
+106,ትንሽ cough እና ድካም አለብኝ,am-en,fatigue|cough,Routine
+107,tinish headache ena dekam alebign,latin-am-en,headache|fatigue,Routine
+108,occasional dry skin since yesterday morning,en,dry_skin,Routine
+109,ቀሊል headache ኣለኒ ግን ደሓን እየ,ti,headache,Routine
+110,ንኽልተ መዓልቲ ንእሽቶ cough ይስምዓኒ ኣሎ,ti-en,cough,Routine
+111,qelil sore throat aleni gin dehan eye,latin-ti-en,sore_throat,Routine
+112,ቀላል cough አለብኝ ለሁለት ቀን,am-en,cough,Routine
+113,qelal headache alebign lehulet qen,latin-am-en,headache,Routine
+114,mild dry skin for two days without fever,en,fever|dry_skin,Routine
+115,patient reports slight fatigue and tiredness,en,fatigue,Routine
+116,ንእሽቶ itching እና ድኻም ይስምዓኒ,ti-en,itching|fatigue,Routine
+117,nishto cough ena dikam yisemani,latin-ti-en,fatigue|cough,Routine
+118,ትንሽ dry skin እና ድካም አለብኝ,am-en,fatigue|dry_skin,Routine
+119,tinish sal ena dekam alebign,latin-am-en,fatigue|cough,Routine
+120,occasional sore throat since yesterday morning,en,sore_throat,Routine
+121,ካብ ትማሊ ጀሚሩ ሓያል ምምላስ ወጺኡኒ,ti,vomiting,Urgent
+122,kab timali jemiru hayal shefta wexiuni,latin-ti-en,skin_rash,Urgent
+123,ከትላንት ጀምሮ ከፍተኛ fever አለብኝ,am-en,fever,Urgent
+124,ketilant jemiro keftegna masakek alebign,latin-am-en,itching,Urgent
+125,"wodey bzu rash alewo, needs clinic check",latin-ti-en,skin_rash,Urgent
+126,persistent swelling getting worse over 24 hours,en,swelling,Urgent
+127,ንሰለስተ መዓልቲ ዝጸንሐ vomiting ምስ ሕበጥ,ti-en,vomiting|swelling,Urgent
+128,seleste mealti ztsenhe tikusat mis hibet,latin-ti-en,fever|swelling,Urgent
+129,ለሶስት ቀን የቆየ fever እና እብጠት አለ,am-en,fever|swelling,Urgent
+130,lesost qen yeqoye allergy ena ibtet ale,latin-am-en,allergy|swelling,Urgent
+131,moderate to severe skin rash affecting sleep,en,skin_rash,Urgent
+132,ህሙም rash እና diarrhea ኣለዎ ሎሚ,ti-en,skin_rash|diarrhea,Urgent
+133,ካብ ትማሊ ጀሚሩ ሓያል ጽልግልግ ወጺኡኒ,ti,dizziness,Urgent
+134,kab timali jemiru hayal allergy wexiuni,latin-ti-en,allergy,Urgent
+135,ከትላንት ጀምሮ ከፍተኛ allergy አለብኝ,am-en,allergy,Urgent
+136,ketilant jemiro keftegna rash alebign,latin-am-en,skin_rash,Urgent
+137,"wodey bzu rash alewo, needs clinic check",latin-ti-en,skin_rash,Urgent
+138,persistent allergy getting worse over 24 hours,en,allergy,Urgent
+139,ንሰለስተ መዓልቲ ዝጸንሐ allergy ምስ ሕበጥ,ti-en,allergy|swelling,Urgent
+140,seleste mealti ztsenhe allergy mis hibet,latin-ti-en,allergy|swelling,Urgent
+141,ለሶስት ቀን የቆየ ሽፍታ እና እብጠት አለ,am-en,skin_rash|swelling,Urgent
+142,lesost qen yeqoye fever ena ibtet ale,latin-am-en,fever|swelling,Urgent
+143,moderate to severe skin rash affecting sleep,en,skin_rash,Urgent
+144,ህሙም vomiting እና fever ኣለዎ ሎሚ,ti-en,fever|vomiting,Urgent
+145,ካብ ትማሊ ጀሚሩ ሓያል ምምላስ ወጺኡኒ,ti,vomiting,Urgent
+146,kab timali jemiru hayal allergy wexiuni,latin-ti-en,allergy,Urgent
+147,ከትላንት ጀምሮ ከፍተኛ allergy አለብኝ,am-en,allergy,Urgent
+148,ketilant jemiro keftegna allergy alebign,latin-am-en,allergy,Urgent
+149,"wodey bzu allergy alewo, needs clinic check",latin-ti-en,allergy,Urgent
+150,persistent swelling getting worse over 24 hours,en,swelling,Urgent
+151,ንሰለስተ መዓልቲ ዝጸንሐ allergy ምስ ሕበጥ,ti-en,allergy|swelling,Urgent
+152,seleste mealti ztsenhe shefta mis hibet,latin-ti-en,skin_rash|swelling,Urgent
+153,ለሶስት ቀን የቆየ fever እና እብጠት አለ,am-en,fever|swelling,Urgent
+154,lesost qen yeqoye allergy ena ibtet ale,latin-am-en,allergy|swelling,Urgent
+155,moderate to severe allergy affecting sleep,en,allergy,Urgent
+156,ህሙም vomiting እና rash ኣለዎ ሎሚ,ti-en,skin_rash|vomiting,Urgent
+157,ካብ ትማሊ ጀሚሩ ሓያል ሽፍታ ወጺኡኒ,ti,skin_rash,Urgent
+158,kab timali jemiru hayal tiqusat wexiuni,latin-ti-en,fever,Urgent
+159,ከትላንት ጀምሮ ከፍተኛ rash አለብኝ,am-en,skin_rash,Urgent
+160,ketilant jemiro keftegna allergy alebign,latin-am-en,allergy,Urgent
+161,"wodey bzu shifta alewo, needs clinic check",latin-ti-en,skin_rash,Urgent
+162,persistent skin rash getting worse over 24 hours,en,skin_rash,Urgent
+163,ንሰለስተ መዓልቲ ዝጸንሐ fever ምስ ሕበጥ,ti-en,fever|swelling,Urgent
+164,seleste mealti ztsenhe allergy mis hibet,latin-ti-en,allergy|swelling,Urgent
+165,ለሶስት ቀን የቆየ allergy እና እብጠት አለ,am-en,allergy|swelling,Urgent
+166,lesost qen yeqoye fever ena ibtet ale,latin-am-en,fever|swelling,Urgent
+167,moderate to severe allergy affecting sleep,en,allergy,Urgent
+168,ህሙም fever እና swelling ኣለዎ ሎሚ,ti-en,fever|swelling,Urgent
+169,ካብ ትማሊ ጀሚሩ ሓያል ጽልግልግ ወጺኡኒ,ti,dizziness,Urgent
+170,kab timali jemiru hayal allergy wexiuni,latin-ti-en,allergy,Urgent
+171,ከትላንት ጀምሮ ከፍተኛ vomiting አለብኝ,am-en,vomiting,Urgent
+172,ketilant jemiro keftegna rash alebign,latin-am-en,skin_rash,Urgent
+173,"wodey bzu tikusat alewo, needs clinic check",latin-ti-en,fever,Urgent
+174,persistent high fever getting worse over 24 hours,en,fever,Urgent
+175,ንሰለስተ መዓልቲ ዝጸንሐ rash ምስ ሕበጥ,ti-en,skin_rash|swelling,Urgent
+176,seleste mealti ztsenhe shifta mis hibet,latin-ti-en,skin_rash|swelling,Urgent
+177,ለሶስት ቀን የቆየ allergy እና እብጠት አለ,am-en,allergy|swelling,Urgent
+178,lesost qen yeqoye allergy ena ibtet ale,latin-am-en,allergy|swelling,Urgent
+179,moderate to severe skin rash affecting sleep,en,skin_rash,Urgent
+180,ህሙም swelling እና rash ኣለዎ ሎሚ,ti-en,skin_rash|swelling,Urgent
+181,ካብ ትማሊ ጀሚሩ ሓያል ትኩሳት ወጺኡኒ,ti,fever,Urgent
+182,kab timali jemiru hayal shifta wexiuni,latin-ti-en,skin_rash,Urgent
+183,ከትላንት ጀምሮ ከፍተኛ rash አለብኝ,am-en,skin_rash,Urgent
+184,ketilant jemiro keftegna tikusat alebign,latin-am-en,fever,Urgent
+185,"wodey bzu allergy alewo, needs clinic check",latin-ti-en,allergy,Urgent
+186,persistent high fever getting worse over 24 hours,en,fever,Urgent
+187,ንሰለስተ መዓልቲ ዝጸንሐ fever ምስ ሕበጥ,ti-en,fever|swelling,Urgent
+188,seleste mealti ztsenhe rash mis hibet,latin-ti-en,skin_rash|swelling,Urgent
+189,ለሶስት ቀን የቆየ fever እና እብጠት አለ,am-en,fever|swelling,Urgent
+190,lesost qen yeqoye rash ena ibtet ale,latin-am-en,skin_rash|swelling,Urgent
+191,moderate to severe skin rash affecting sleep,en,skin_rash,Urgent
+192,ህሙም swelling እና vomiting ኣለዎ ሎሚ,ti-en,vomiting|swelling,Urgent
+193,ካብ ትማሊ ጀሚሩ ሓያል ውጽኣት ወጺኡኒ,ti,diarrhea,Urgent
+194,kab timali jemiru hayal tikusat wexiuni,latin-ti-en,fever,Urgent
+195,ከትላንት ጀምሮ ከፍተኛ ሽፍታ አለብኝ,am-en,skin_rash,Urgent
+196,ketilant jemiro keftegna masakek alebign,latin-am-en,itching,Urgent
+197,"wodey bzu shifta alewo, needs clinic check",latin-ti-en,skin_rash,Urgent
+198,persistent swelling getting worse over 24 hours,en,swelling,Urgent
+199,ንሰለስተ መዓልቲ ዝጸንሐ rash ምስ ሕበጥ,ti-en,skin_rash|swelling,Urgent
+200,seleste mealti ztsenhe shefta mis hibet,latin-ti-en,skin_rash|swelling,Urgent
+201,ለሶስት ቀን የቆየ allergy እና እብጠት አለ,am-en,allergy|swelling,Urgent
+202,lesost qen yeqoye tikusat ena ibtet ale,latin-am-en,fever|swelling,Urgent
+203,moderate to severe high fever affecting sleep,en,fever,Urgent
+204,ህሙም vomiting እና fever ኣለዎ ሎሚ,ti-en,fever|vomiting,Urgent
+205,ካብ ትማሊ ጀሚሩ ሓያል ሽፍታ ወጺኡኒ,ti,skin_rash,Urgent
+206,kab timali jemiru hayal rash wexiuni,latin-ti-en,skin_rash,Urgent
+207,ከትላንት ጀምሮ ከፍተኛ rash አለብኝ,am-en,skin_rash,Urgent
+208,ketilant jemiro keftegna shifta alebign,latin-am-en,skin_rash,Urgent
+209,"wodey bzu shefta alewo, needs clinic check",latin-ti-en,skin_rash,Urgent
+210,persistent vomiting getting worse over 24 hours,en,vomiting,Urgent
+211,ንሰለስተ መዓልቲ ዝጸንሐ vomiting ምስ ሕበጥ,ti-en,vomiting|swelling,Urgent
+212,seleste mealti ztsenhe tikusat mis hibet,latin-ti-en,fever|swelling,Urgent
+213,ለሶስት ቀን የቆየ fever እና እብጠት አለ,am-en,fever|swelling,Urgent
+214,lesost qen yeqoye shifta ena ibtet ale,latin-am-en,skin_rash|swelling,Urgent
+215,moderate to severe persistent diarrhea affecting sleep,en,diarrhea,Urgent
+216,ህሙም diarrhea እና allergy ኣለዎ ሎሚ,ti-en,allergy|diarrhea,Urgent
+217,ካብ ትማሊ ጀሚሩ ሓያል ጽልግልግ ወጺኡኒ,ti,dizziness,Urgent
+218,kab timali jemiru hayal allergy wexiuni,latin-ti-en,allergy,Urgent
+219,ከትላንት ጀምሮ ከፍተኛ fever አለብኝ,am-en,fever,Urgent
+220,ketilant jemiro keftegna fever alebign,latin-am-en,fever,Urgent
+221,"wodey bzu shifta alewo, needs clinic check",latin-ti-en,skin_rash,Urgent
+222,persistent swelling getting worse over 24 hours,en,swelling,Urgent
+223,ንሰለስተ መዓልቲ ዝጸንሐ rash ምስ ሕበጥ,ti-en,skin_rash|swelling,Urgent
+224,seleste mealti ztsenhe shifta mis hibet,latin-ti-en,skin_rash|swelling,Urgent
+225,ለሶስት ቀን የቆየ allergy እና እብጠት አለ,am-en,allergy|swelling,Urgent
+226,lesost qen yeqoye allergy ena ibtet ale,latin-am-en,allergy|swelling,Urgent
+227,moderate to severe high fever affecting sleep,en,fever,Urgent
+228,ህሙም allergy እና rash ኣለዎ ሎሚ,ti-en,skin_rash|allergy,Urgent
+229,ካብ ትማሊ ጀሚሩ ሓያል ትኩሳት ወጺኡኒ,ti,fever,Urgent
+230,kab timali jemiru hayal rash wexiuni,latin-ti-en,skin_rash,Urgent
+231,ከትላንት ጀምሮ ከፍተኛ ሽፍታ አለብኝ,am-en,skin_rash,Urgent
+232,ketilant jemiro keftegna rash alebign,latin-am-en,skin_rash,Urgent
+233,"wodey bzu rash alewo, needs clinic check",latin-ti-en,skin_rash,Urgent
+234,persistent allergy getting worse over 24 hours,en,allergy,Urgent
+235,ንሰለስተ መዓልቲ ዝጸንሐ rash ምስ ሕበጥ,ti-en,skin_rash|swelling,Urgent
+236,seleste mealti ztsenhe shifta mis hibet,latin-ti-en,skin_rash|swelling,Urgent
+237,ለሶስት ቀን የቆየ ሽፍታ እና እብጠት አለ,am-en,skin_rash|swelling,Urgent
+238,lesost qen yeqoye allergy ena ibtet ale,latin-am-en,allergy|swelling,Urgent
+239,moderate to severe persistent diarrhea affecting sleep,en,diarrhea,Urgent
+240,ህሙም fever እና vomiting ኣለዎ ሎሚ,ti-en,fever|vomiting,Urgent
+241,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+242,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+243,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+244,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+245,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+246,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+247,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+248,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+249,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+250,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+251,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+252,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+253,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+254,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+255,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+256,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+257,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+258,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+259,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+260,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+261,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+262,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+263,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+264,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+265,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+266,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+267,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+268,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+269,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+270,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+271,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+272,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+273,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+274,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+275,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+276,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+277,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+278,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+279,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+280,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+281,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+282,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+283,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+284,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+285,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+286,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+287,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+288,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+289,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+290,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+291,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+292,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+293,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+294,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+295,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+296,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+297,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+298,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+299,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+300,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+301,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+302,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+303,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+304,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+305,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+306,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+307,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+308,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+309,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+310,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+311,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+312,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+313,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+314,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+315,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+316,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+317,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+318,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+319,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+320,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+321,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+322,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+323,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+324,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+325,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+326,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+327,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+328,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+329,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+330,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+331,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+332,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+333,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+334,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+335,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+336,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+337,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+338,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+339,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+340,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+341,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+342,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+343,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+344,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+345,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+346,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+347,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+348,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency
+349,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency
+350,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency
+351,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency
+352,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency
+353,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency
+354,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency
+355,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency
+356,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency
+357,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency
+358,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency
+359,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency
+360,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency

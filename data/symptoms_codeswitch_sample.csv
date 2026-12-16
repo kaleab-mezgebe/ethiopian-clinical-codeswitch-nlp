@@ -1,0 +1,25 @@
+id,raw_text,language_mix,normalized_symptoms,urgency
+1,"ካብ ትማሊ ጀሚሩ ኣብ ኢደይ rash ወጺኡኒ",ti-en,skin_rash,Urgent
+2,"kab timali jemiru ab idey rash wexiuni",latin-ti-en,skin_rash,Urgent
+3,"ከፍተኛ fever እና allergy አለብኝ",am-en,fever|allergy,Urgent
+4,"keftegna fever ena allergy alebign",latin-am-en,fever|allergy,Urgent
+5,"wodey bzu fever alewo, kab timali jemiru rash wexiuni",latin-ti-en,fever|skin_rash,Urgent
+6,"ህሙም ከፍተኛ chest pain እና breathing chigir alebet",am-en-latin,chest_pain|breathing_difficulty,Emergency
+7,"ab afunchey bzu dem ywexi alo",latin-ti,bleeding,Emergency
+8,"patient has severe shortness of breath and chest pain",en,breathing_difficulty|chest_pain,Emergency
+9,"ቀሊል headache ከምኡውን ድኻም ይስምዓኒ ኣሎ",ti-en,headache|fatigue,Routine
+10,"qelil headache ena dikam yisemagn al",latin-am-en,headache|fatigue,Routine
+11,"ቆርበተይ ይሓክኽን ቀይሕ ሽፍታ ኣለዎን",ti,skin_rash|itching,Urgent
+12,"qorbetey yhakikn qeyih shifta alewon",latin-ti,skin_rash|itching,Urgent
+13,"የቆዳ ሽፍታ እና ማሳከክ አለብኝ",am,skin_rash|itching,Urgent
+14,"yeqoda shifta ena masakek alebign",latin-am,skin_rash|itching,Urgent
+15,"ንሰለስተ መዓልቲ ዝጸንሐ diarrhea እና vomiting",ti-en,diarrhea|vomiting,Urgent
+16,"sele-ste mealti ztsenhe diarrhea ena vomiting",latin-ti-en,diarrhea|vomiting,Urgent
+17,"ከባድ abdominal pain እና ተደጋጋሚ vomiting አለው",am-en,abdominal_pain|vomiting,Emergency
+18,"mild cough and sore throat for two days",en,cough|sore_throat,Routine
+19,"ንእሽቶ cough እና ጉሮሮ ቃንዛ",ti-en,cough|sore_throat,Routine
+20,"nishto cough ena guroro qanza",latin-ti-en,cough|sore_throat,Routine
+21,"unconscious patient with high fever and seizure",en,unconscious|fever|seizure,Emergency
+22,"ራሱን ስቷል ከፍተኛ ትኩሳት አለው",am,unconscious|fever,Emergency
+23,"bzu tiqusat ena melsi meqeyar alo",latin-ti,fever|confusion,Emergency
+24,"dry skin on arms with mild itching for one week",en,dry_skin|itching,Routine
