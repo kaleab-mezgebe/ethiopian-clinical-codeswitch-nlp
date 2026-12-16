@@ -1,0 +1,421 @@
+id,raw_text,language_mix,normalized_symptoms,urgency,source
+1,ቀሊል ንቑጽ ቆርበት ኣለኒ ግን ደሓን እየ,ti,dry_skin,Routine,curated_codeswitch
+2,ንኽልተ መዓልቲ ንእሽቶ headache ይስምዓኒ ኣሎ,ti-en,headache,Routine,curated_codeswitch
+3,qelil headache aleni gin dehan eye,latin-ti-en,headache,Routine,curated_codeswitch
+4,ቀላል ማሳከክ አለብኝ ለሁለት ቀን,am-en,itching,Routine,curated_codeswitch
+5,qelal cough alebign lehulet qen,latin-am-en,cough,Routine,curated_codeswitch
+6,mild dry skin for two days without fever,en,fever|dry_skin,Routine,curated_codeswitch
+7,patient reports slight dry skin and tiredness,en,fatigue|dry_skin,Routine,curated_codeswitch
+8,ንእሽቶ dry skin እና ድኻም ይስምዓኒ,ti-en,fatigue|dry_skin,Routine,curated_codeswitch
+9,nishto dikam ena dikam yisemani,latin-ti-en,fatigue,Routine,curated_codeswitch
+10,ትንሽ headache እና ድካም አለብኝ,am-en,headache|fatigue,Routine,curated_codeswitch
+11,tinish sal ena dekam alebign,latin-am-en,fatigue|cough,Routine,curated_codeswitch
+12,occasional mild itching since yesterday morning,en,itching,Routine,curated_codeswitch
+13,ቀሊል ጉሮሮ ቃንዛ ኣለኒ ግን ደሓን እየ,ti,sore_throat,Routine,curated_codeswitch
+14,qelil guroro qanza aleni gin dehan eye,latin-ti-en,sore_throat,Routine,curated_codeswitch
+15,ቀላል sore throat አለብኝ ለሁለት ቀን,am-en,sore_throat,Routine,curated_codeswitch
+16,qelal headache alebign lehulet qen,latin-am-en,headache,Routine,curated_codeswitch
+17,mild headache for two days without fever,en,fever|headache,Routine,curated_codeswitch
+18,patient reports slight headache and tiredness,en,headache|fatigue,Routine,curated_codeswitch
+19,nishto dry skin ena dikam yisemani,latin-ti-en,fatigue|dry_skin,Routine,curated_codeswitch
+20,ትንሽ fatigue እና ድካም አለብኝ,am-en,fatigue,Routine,curated_codeswitch
+21,tinish ras mitat ena dekam alebign,latin-am-en,headache|fatigue,Routine,curated_codeswitch
+22,occasional headache since yesterday morning,en,headache,Routine,curated_codeswitch
+23,ንኽልተ መዓልቲ ንእሽቶ dry skin ይስምዓኒ ኣሎ,ti-en,dry_skin,Routine,curated_codeswitch
+24,qelil dikam aleni gin dehan eye,latin-ti-en,fatigue,Routine,curated_codeswitch
+25,qelal sal alebign lehulet qen,latin-am-en,cough,Routine,curated_codeswitch
+26,mild fatigue for two days without fever,en,fever|fatigue,Routine,curated_codeswitch
+27,patient reports slight sore throat and tiredness,en,fatigue|sore_throat,Routine,curated_codeswitch
+28,nishto sore throat ena dikam yisemani,latin-ti-en,fatigue|sore_throat,Routine,curated_codeswitch
+29,tinish cough ena dekam alebign,latin-am-en,fatigue|cough,Routine,curated_codeswitch
+30,ቀሊል dry skin ኣለኒ ግን ደሓን እየ,ti,dry_skin,Routine,curated_codeswitch
+31,ንኽልተ መዓልቲ ንእሽቶ itching ይስምዓኒ ኣሎ,ti-en,itching,Routine,curated_codeswitch
+32,qelil sore throat aleni gin dehan eye,latin-ti-en,sore_throat,Routine,curated_codeswitch
+33,ቀላል cough አለብኝ ለሁለት ቀን,am-en,cough,Routine,curated_codeswitch
+34,ንእሽቶ cough እና ድኻም ይስምዓኒ,ti-en,fatigue|cough,Routine,curated_codeswitch
+35,nishto headache ena dikam yisemani,latin-ti-en,headache|fatigue,Routine,curated_codeswitch
+36,tinish sore throat ena dekam alebign,latin-am-en,fatigue|sore_throat,Routine,curated_codeswitch
+37,ቀሊል ሰዓል ኣለኒ ግን ደሓን እየ,ti,cough,Routine,curated_codeswitch
+38,ንኽልተ መዓልቲ ንእሽቶ cough ይስምዓኒ ኣሎ,ti-en,cough,Routine,curated_codeswitch
+39,mild mild itching for two days without fever,en,itching|fever,Routine,curated_codeswitch
+40,ንእሽቶ fatigue እና ድኻም ይስምዓኒ,ti-en,fatigue,Routine,curated_codeswitch
+41,ትንሽ sore throat እና ድካም አለብኝ,am-en,fatigue|sore_throat,Routine,curated_codeswitch
+42,tinish headache ena dekam alebign,latin-am-en,headache|fatigue,Routine,curated_codeswitch
+43,occasional fatigue since yesterday morning,en,fatigue,Routine,curated_codeswitch
+44,qelal ras mitat alebign lehulet qen,latin-am-en,headache,Routine,curated_codeswitch
+45,patient reports slight mild itching and tiredness,en,itching|fatigue,Routine,curated_codeswitch
+46,ንእሽቶ headache እና ድኻም ይስምዓኒ,ti-en,headache|fatigue,Routine,curated_codeswitch
+47,ትንሽ ማሳከክ እና ድካም አለብኝ,am-en,itching|fatigue,Routine,curated_codeswitch
+48,tinish dry skin ena dekam alebign,latin-am-en,fatigue|dry_skin,Routine,curated_codeswitch
+49,occasional cough since yesterday morning,en,cough,Routine,curated_codeswitch
+50,ቀሊል headache ኣለኒ ግን ደሓን እየ,ti,headache,Routine,curated_codeswitch
+51,mild sore throat for two days without fever,en,fever|sore_throat,Routine,curated_codeswitch
+52,ትንሽ cough እና ድካም አለብኝ,am-en,fatigue|cough,Routine,curated_codeswitch
+53,occasional dry skin since yesterday morning,en,dry_skin,Routine,curated_codeswitch
+54,patient reports slight fatigue and tiredness,en,fatigue,Routine,curated_codeswitch
+55,ንእሽቶ itching እና ድኻም ይስምዓኒ,ti-en,itching|fatigue,Routine,curated_codeswitch
+56,ንኽልተ መዓልቲ ንእሽቶ sore throat ይስምዓኒ ኣሎ,ti-en,sore_throat,Routine,curated_codeswitch
+57,nishto cough ena dikam yisemani,latin-ti-en,fatigue|cough,Routine,curated_codeswitch
+58,ትንሽ dry skin እና ድካም አለብኝ,am-en,fatigue|dry_skin,Routine,curated_codeswitch
+59,occasional sore throat since yesterday morning,en,sore_throat,Routine,curated_codeswitch
+60,ካብ ትማሊ ጀሚሩ ሓያል ምምላስ ወጺኡኒ,ti,vomiting,Urgent,curated_codeswitch
+61,kab timali jemiru hayal shefta wexiuni,latin-ti-en,skin_rash,Urgent,curated_codeswitch
+62,ከትላንት ጀምሮ ከፍተኛ fever አለብኝ,am-en,fever,Urgent,curated_codeswitch
+63,ketilant jemiro keftegna masakek alebign,latin-am-en,itching,Urgent,curated_codeswitch
+64,"wodey bzu rash alewo, needs clinic check",latin-ti-en,skin_rash,Urgent,curated_codeswitch
+65,persistent swelling getting worse over 24 hours,en,swelling,Urgent,curated_codeswitch
+66,ንሰለስተ መዓልቲ ዝጸንሐ vomiting ምስ ሕበጥ,ti-en,vomiting|swelling,Urgent,curated_codeswitch
+67,seleste mealti ztsenhe tikusat mis hibet,latin-ti-en,fever|swelling,Urgent,curated_codeswitch
+68,ለሶስት ቀን የቆየ fever እና እብጠት አለ,am-en,fever|swelling,Urgent,curated_codeswitch
+69,lesost qen yeqoye allergy ena ibtet ale,latin-am-en,allergy|swelling,Urgent,curated_codeswitch
+70,moderate to severe skin rash affecting sleep,en,skin_rash,Urgent,curated_codeswitch
+71,ህሙም rash እና diarrhea ኣለዎ ሎሚ,ti-en,skin_rash|diarrhea,Urgent,curated_codeswitch
+72,ካብ ትማሊ ጀሚሩ ሓያል ጽልግልግ ወጺኡኒ,ti,dizziness,Urgent,curated_codeswitch
+73,kab timali jemiru hayal allergy wexiuni,latin-ti-en,allergy,Urgent,curated_codeswitch
+74,ከትላንት ጀምሮ ከፍተኛ allergy አለብኝ,am-en,allergy,Urgent,curated_codeswitch
+75,ketilant jemiro keftegna rash alebign,latin-am-en,skin_rash,Urgent,curated_codeswitch
+76,persistent allergy getting worse over 24 hours,en,allergy,Urgent,curated_codeswitch
+77,ንሰለስተ መዓልቲ ዝጸንሐ allergy ምስ ሕበጥ,ti-en,allergy|swelling,Urgent,curated_codeswitch
+78,seleste mealti ztsenhe allergy mis hibet,latin-ti-en,allergy|swelling,Urgent,curated_codeswitch
+79,ለሶስት ቀን የቆየ ሽፍታ እና እብጠት አለ,am-en,skin_rash|swelling,Urgent,curated_codeswitch
+80,lesost qen yeqoye fever ena ibtet ale,latin-am-en,fever|swelling,Urgent,curated_codeswitch
+81,ህሙም vomiting እና fever ኣለዎ ሎሚ,ti-en,fever|vomiting,Urgent,curated_codeswitch
+82,ketilant jemiro keftegna allergy alebign,latin-am-en,allergy,Urgent,curated_codeswitch
+83,"wodey bzu allergy alewo, needs clinic check",latin-ti-en,allergy,Urgent,curated_codeswitch
+84,seleste mealti ztsenhe shefta mis hibet,latin-ti-en,skin_rash|swelling,Urgent,curated_codeswitch
+85,moderate to severe allergy affecting sleep,en,allergy,Urgent,curated_codeswitch
+86,ህሙም vomiting እና rash ኣለዎ ሎሚ,ti-en,skin_rash|vomiting,Urgent,curated_codeswitch
+87,ካብ ትማሊ ጀሚሩ ሓያል ሽፍታ ወጺኡኒ,ti,skin_rash,Urgent,curated_codeswitch
+88,kab timali jemiru hayal tiqusat wexiuni,latin-ti-en,fever,Urgent,curated_codeswitch
+89,ከትላንት ጀምሮ ከፍተኛ rash አለብኝ,am-en,skin_rash,Urgent,curated_codeswitch
+90,"wodey bzu shifta alewo, needs clinic check",latin-ti-en,skin_rash,Urgent,curated_codeswitch
+91,persistent skin rash getting worse over 24 hours,en,skin_rash,Urgent,curated_codeswitch
+92,ንሰለስተ መዓልቲ ዝጸንሐ fever ምስ ሕበጥ,ti-en,fever|swelling,Urgent,curated_codeswitch
+93,ለሶስት ቀን የቆየ allergy እና እብጠት አለ,am-en,allergy|swelling,Urgent,curated_codeswitch
+94,ህሙም fever እና swelling ኣለዎ ሎሚ,ti-en,fever|swelling,Urgent,curated_codeswitch
+95,ከትላንት ጀምሮ ከፍተኛ vomiting አለብኝ,am-en,vomiting,Urgent,curated_codeswitch
+96,"wodey bzu tikusat alewo, needs clinic check",latin-ti-en,fever,Urgent,curated_codeswitch
+97,persistent high fever getting worse over 24 hours,en,fever,Urgent,curated_codeswitch
+98,ንሰለስተ መዓልቲ ዝጸንሐ rash ምስ ሕበጥ,ti-en,skin_rash|swelling,Urgent,curated_codeswitch
+99,seleste mealti ztsenhe shifta mis hibet,latin-ti-en,skin_rash|swelling,Urgent,curated_codeswitch
+100,ህሙም swelling እና rash ኣለዎ ሎሚ,ti-en,skin_rash|swelling,Urgent,curated_codeswitch
+101,ካብ ትማሊ ጀሚሩ ሓያል ትኩሳት ወጺኡኒ,ti,fever,Urgent,curated_codeswitch
+102,kab timali jemiru hayal shifta wexiuni,latin-ti-en,skin_rash,Urgent,curated_codeswitch
+103,ketilant jemiro keftegna tikusat alebign,latin-am-en,fever,Urgent,curated_codeswitch
+104,seleste mealti ztsenhe rash mis hibet,latin-ti-en,skin_rash|swelling,Urgent,curated_codeswitch
+105,lesost qen yeqoye rash ena ibtet ale,latin-am-en,skin_rash|swelling,Urgent,curated_codeswitch
+106,ህሙም swelling እና vomiting ኣለዎ ሎሚ,ti-en,vomiting|swelling,Urgent,curated_codeswitch
+107,ካብ ትማሊ ጀሚሩ ሓያል ውጽኣት ወጺኡኒ,ti,diarrhea,Urgent,curated_codeswitch
+108,kab timali jemiru hayal tikusat wexiuni,latin-ti-en,fever,Urgent,curated_codeswitch
+109,ከትላንት ጀምሮ ከፍተኛ ሽፍታ አለብኝ,am-en,skin_rash,Urgent,curated_codeswitch
+110,lesost qen yeqoye tikusat ena ibtet ale,latin-am-en,fever|swelling,Urgent,curated_codeswitch
+111,moderate to severe high fever affecting sleep,en,fever,Urgent,curated_codeswitch
+112,kab timali jemiru hayal rash wexiuni,latin-ti-en,skin_rash,Urgent,curated_codeswitch
+113,ketilant jemiro keftegna shifta alebign,latin-am-en,skin_rash,Urgent,curated_codeswitch
+114,"wodey bzu shefta alewo, needs clinic check",latin-ti-en,skin_rash,Urgent,curated_codeswitch
+115,persistent vomiting getting worse over 24 hours,en,vomiting,Urgent,curated_codeswitch
+116,lesost qen yeqoye shifta ena ibtet ale,latin-am-en,skin_rash|swelling,Urgent,curated_codeswitch
+117,moderate to severe persistent diarrhea affecting sleep,en,diarrhea,Urgent,curated_codeswitch
+118,ህሙም diarrhea እና allergy ኣለዎ ሎሚ,ti-en,allergy|diarrhea,Urgent,curated_codeswitch
+119,ketilant jemiro keftegna fever alebign,latin-am-en,fever,Urgent,curated_codeswitch
+120,ህሙም allergy እና rash ኣለዎ ሎሚ,ti-en,skin_rash|allergy,Urgent,curated_codeswitch
+121,ህሙም fever እና vomiting ኣለዎ ሎሚ,ti-en,fever|vomiting,Urgent,curated_codeswitch
+122,ህሙም ሓያል chest pain እና breathing chigir ኣለዎ ህጹጽ እዩ,ti-en,chest_pain|breathing_difficulty,Emergency,curated_codeswitch
+123,himum hayal chest pain ena shortness of breath alewo hitsuts eyu,latin-ti-en,chest_pain|breathing_difficulty,Emergency,curated_codeswitch
+124,ህሙም ከፍተኛ ደረት ቃንዛ እና ምስትንፋስ ጸገም አለበት አስቸኳይ,am-en,chest_pain|breathing_difficulty,Emergency,curated_codeswitch
+125,himum keftegna deret qanza ena breathing chegir alebet ascheqway,latin-am-en,chest_pain|breathing_difficulty,Emergency,curated_codeswitch
+126,emergency patient with sudden bleeding and dizziness,en,bleeding|dizziness,Emergency,curated_codeswitch
+127,ab afunchey bzu ደም ywexi alo,latin-ti,bleeding,Emergency,curated_codeswitch
+128,ራሱን ስቷል ከፍተኛ unconscious አለው,am,unconscious,Emergency,curated_codeswitch
+129,rasun situal keftegna ራሱን ስቷል alew,latin-am,unconscious,Emergency,curated_codeswitch
+130,severe fever with confusion started 30 minutes ago,en,fever|confusion,Emergency,curated_codeswitch
+131,ብዙሕ tiqusat ምስ melsi meqeyar ተራእዩዎ,ti-en,fever|confusion,Emergency,curated_codeswitch
+132,bzuh abdominal pain mis vomiting teraeyuwo,latin-ti-en,vomiting|abdominal_pain,Emergency,curated_codeswitch
+133,acute seizure and breathing difficulty requiring immediate referral,en,breathing_difficulty|seizure,Emergency,curated_codeswitch
+134,ሕክምናዊ ምኽርታት ክንድም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+135,ንሓሙሙ ጥዕና ዘይብሎም ክንረክብ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+136,ናይ ጥዕና ጥንቃቐ ክንምህር ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+137,ሕክምናዊ መሳርሒታት ክንጥቀም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+138,ንናይ ቆልዑ ጥዕና ክንጠንቀቕ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+139,ንኣደት ኣብ ጥዕና ናይ ቆልዑ ክንሓልይ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+140,ንዓቕሊ ሓሙሙ ክንጥዕም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+141,ንምግቢ ጥዕና ዝህብ ክንመርጽ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+142,ንእእርሰና ጥዕና ዘይብሎም እንተኮይኖም ክንረድኦም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+143,ብዝብል ጊዜ ንሕክምናዊ ፍርድ ክንስማማ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+144,ንሓሙሙ ኣብ ሆስፒታል ክንቅበሎም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+145,ንሓሙም ጥዕና ክንሓልየሉ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+146,ንሓሙሙ ክንረድኦም ክንደሊ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+147,ንሕክምናዊ ፈተነታት ክንድም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+148,ናይ ሕክምና ታሪኽ ክንጽሕፍ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+149,ንሓሙሙ ሓበሬታ ክንህቦም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+150,ንቆልዑ ኣምልኾ ጥዕና ክንምህሮም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+151,ንሕክምናዊ ዕረት ክንፍትሽ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+152,ንዓቕሊ ሰብነት ክንሓልይ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+153,ንዓቕሊ መጥፍኢ ክንጠንቀቕ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+154,ንፍረታት ብዝብል ጊዜ ክንበልዕ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+155,ንጣዕሙት ምግቢ ክንመርጽ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+156,ንሚዛናዊ ምግቢ ክንበልዕ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+157,ንማይ ብብዙሕ ክንሰቲ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+158,ንጣዕሙት ዘይኮነ ምግቢ ክንደልይ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+159,ንኢድና ብዝብል ጊዜ ክንካልእ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+160,ንናይ ጽሩይነት ስርዓታት ክንከተል ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+161,ንኣካባብና ክንጸር ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+162,ንሓሳብ ጽሩይነት ክንጠንቀቕ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+163,ንቆልዑ ኣምልኾ ናይ መክተብ ክንምህሮም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+164,ንመክተብታት ብግዜ ናይ መጀመሪያ ክንድም ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+165,ንናይ መክተብ ጥቅም ክንፈልጥ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+166,ንሓሳብ ጥዕና ክንጠንቀቕ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+167,ንሓደሽ ናይ ሓሳብ ሕማማት ክንድምስስ ኣለና.,ti,general_medical,Routine,hf_tigrinya_medical
+168,"My friend was forced into sex by someone she knows. What immediate steps should she take regarding safety, medical care, legal options, and emotional support?",en,general_medical,Emergency,hf_afrihealth
+169,"I am 55 years old and experiencing tight chest pressure radiating to my left arm. Given these potential heart attack symptoms, what immediate steps should I take?",en,general_medical,Emergency,hf_afrihealth
+170,"My brother drinks alcohol daily and becomes violent. Provide actionable, safe steps to help him, prioritizing my safety and including professional resources for alcohol use disorder and domestic violence.",en,general_medical,Urgent,hf_afrihealth
+171,"I am a healthcare worker who just sustained a needlestick injury from a needle used on a patient. Provide immediate, step-by-step first aid instructions and outline the urgent post-exposure prophylaxis (PEP) protocols I must follow.",en,general_medical,Emergency,hf_afrihealth
+172,"I am a community health worker experiencing constant exhaustion and emotional drain. Could you help me determine if these symptoms indicate burnout by:
+1. Comparing my experience to the clinical definition of burnout.
+2. Listing key signs specific to community health workers.
+3. Suggesting immediate, actionable steps for self-care or professional support.",en,general_medical,Urgent,hf_afrihealth
+173,"EMERGENCY: My toddler is choking on food, unable to cough or cry. Provide immediate, step-by-step first aid instructions for a conscious child under 1 year old versus over 1 year old, including when to call emergency services.",en,cough,Emergency,hf_afrihealth
+174,I recently discovered I am pregnant. When should I schedule my first prenatal checkup?,en,general_medical,Urgent,hf_afrihealth
+175,"My teenage son is experiencing sharp pain in the lower right side of his abdomen and has been vomiting. Given these potential signs of appendicitis, what immediate steps should we take?",en,vomiting,Emergency,hf_afrihealth
+176,"I experience severe pain and very heavy bleeding during my periods, causing me to miss school monthly. Is this normal, or could it indicate an underlying condition like menorrhagia (abnormally heavy bleeding) or dysmenorrhea (severe menstrual pain)? Please explain what is considered typical versus when I should seek medical advice.",en,bleeding,Urgent,hf_afrihealth
+177,"We have been trying to conceive for over a year without success. Please explain the potential medical causes for both partners, outline standard diagnostic steps, and provide guidance on when to seek professional fertility evaluation.",en,general_medical,Routine,hf_afrihealth
+178,"I cannot read the medicine label because it is in an unfamiliar language, and my pharmacist is unavailable. Please provide general guidance on how to interpret common dosage instructions and safety warnings on medication labels, while emphasizing that I must verify this information with a healthcare professional before taking the medicine.",en,general_medical,Urgent,hf_afrihealth
+179,"I severely twisted my ankle, and it is very swollen. Please explain the key differences between a broken bone (fracture) and a stretched or torn ligament (sprain), list the specific symptoms that indicate a fracture requiring immediate medical attention, and provide clear guidance on when I should see a doctor.",en,swelling,Urgent,hf_afrihealth
+180,My child has been diagnosed with malaria and treated. Can she get infected again?,en,general_medical,Urgent,hf_afrihealth
+181,I have circular skin patches that are lighter than my surrounding skin and feel numb. What are the potential medical causes for these specific symptoms?,en,general_medical,Urgent,hf_afrihealth
+182,"Explain the key differences between an electrical burn caused by a downed power line and a typical thermal burn. Focus on unique injury mechanisms, internal tissue damage, and specific medical risks.",en,general_medical,Emergency,hf_afrihealth
+183,"I experience persistent extreme fatigue, and my nails are brittle and spoon-shaped. Based on these specific symptoms, what are the most likely medical causes?",en,fatigue,Urgent,hf_afrihealth
+184,"Provide a concise, actionable guide on preventing dengue fever in a neighborhood with high mosquito density. Structure the response with clear headers and bullet points covering: 1) Personal protection measures (e.g., repellents, clothing), 2) Home environment safeguards (e.g., screens, nets), and 3) Community-level source reduction (e.g., eliminating standing water). Ensure the tone is practical and urgent, suitable for immediate implementation by residents.",en,fever,Urgent,hf_afrihealth
+185,"List effective non-refrigerated methods to preserve fish and prevent spoilage, detailing the basic steps and required materials for each technique.",en,general_medical,Routine,hf_afrihealth
+186,"Is boiling river water sufficient to make it safe for drinking, or are additional purification steps required?",en,general_medical,Urgent,hf_afrihealth
+187,I have experienced severe daily headaches accompanied by blurry vision for the past week. What are the potential causes?,en,headache,Urgent,hf_afrihealth
+188,Can sexually transmitted infections (STIs) be transmitted through contact with toilet seats or by sharing towels?,en,general_medical,Routine,hf_afrihealth
+189,"We have a large harvest of garden tomatoes and no refrigerator. Provide practical, non-refrigerated methods to prevent them from spoiling, prioritizing techniques suitable for a home setting.",en,general_medical,Routine,hf_afrihealth
+190,I am experiencing a burning sensation during urination and unusual discharge. What are the potential causes of these symptoms?,en,general_medical,Urgent,hf_afrihealth
+191,"Provide immediate, step-by-step first aid instructions for an unconscious or conscious adult who is choking and unable to speak or breathe. Clearly explain how to perform abdominal thrusts (the Heimlich maneuver), what to do if the person becomes unconscious, and when to call emergency services. Use clear, urgent, and actionable language suitable for a layperson in an emergency.",en,unconscious,Emergency,hf_afrihealth
+192,"My neighbor claims vaccines are dangerous and advises against vaccinating my child. Is this claim accurate? Please provide a clear, evidence-based assessment of vaccine safety and the medical consensus on childhood vaccination to help me make an informed decision.",en,general_medical,Urgent,hf_afrihealth
+193,"My teenage daughter is self-harming by cutting. Provide immediate, actionable steps I should take to ensure her safety, secure professional help, and support her emotionally.",en,general_medical,Emergency,hf_afrihealth
+194,"I cannot afford sanitary pads. What are safe, hygienic, and accessible alternatives?",en,general_medical,Routine,hf_afrihealth
+195,"My children play outside all day during hot weather. Provide a concise, actionable guide to prevent heat illness, covering hydration, clothing, scheduling, and warning signs.",en,general_medical,Routine,hf_afrihealth
+196,"My husband has been diagnosed with tuberculosis (TB). What is the risk of our children contracting the disease, and what immediate steps should we take to prevent transmission?",en,general_medical,Emergency,hf_afrihealth
+197,"My grandfather collapsed while working in the hot sun; his skin is hot and dry, and he appears confused. These are signs of heat stroke. Provide immediate, step-by-step first aid instructions to stabilize him before emergency services arrive.",en,general_medical,Emergency,hf_afrihealth
+198,"I have been coughing for over three weeks, occasionally coughing up blood. Could these symptoms indicate tuberculosis (TB), and what immediate steps should I take?",en,bleeding|cough,Emergency,hf_afrihealth
+199,What is the recommended timeframe for a newborn's first medical checkup after birth?,en,general_medical,Urgent,hf_afrihealth
+200,"My son fell from a tree, and his arm appears bent at an unnatural angle. Should I attempt to straighten it, or is there a safer immediate action I should take?",en,general_medical,Emergency,hf_afrihealth
+201,"I stopped taking my prescribed metformin (a medication for diabetes) to use a traditional healer's remedy instead, and now I feel unwell. Explain the likely medical causes for my symptoms and emphasize the urgent need to seek professional medical attention.",en,general_medical,Emergency,hf_afrihealth
+202,Is it safe to give my 3-year-old the same cough syrup I use if I simply reduce the dosage? Please explain the specific risks of adult medication for toddlers and provide guidance on safe alternatives.,en,cough,Urgent,hf_afrihealth
+203,"Provide practical guidelines for storing medicines without a refrigerator. Include specific advice on ideal temperature ranges, protection from light and moisture, and identify which common medications require special attention or alternative cooling methods.",en,general_medical,Routine,hf_afrihealth
+204,"I am currently taking blood pressure medication. Is it safe to also take ibuprofen for joint pain? Please analyze potential drug interactions, explain the specific risks involved, and suggest safer alternatives if applicable.",en,bleeding,Urgent,hf_afrihealth
+205,"I suffer from constant worry and insomnia. Please suggest effective, evidence-based natural remedies to help me relax and sleep better.",en,general_medical,Routine,hf_afrihealth
+206,"My child has swollen belly, changed hair color, and poor appetite. What could be wrong?",en,swelling,Emergency,hf_afrihealth
+207,"My child has itchy red bumps all over her body and a slight fever. Could this be measles, or what other conditions should I consider?",en,itching|fever,Urgent,hf_afrihealth
+208,"My 8-year-old has started bedwetting again after our home was destroyed by floods. Should I punish him, or is there a better approach to handle this trauma-related regression?",en,general_medical,Routine,hf_afrihealth
+209,"My child missed scheduled vaccinations due to travel. Is it still possible for her to catch up on the missed doses, and what are the general steps to do so?",en,general_medical,Routine,hf_afrihealth
+210,I have run out of my diabetes medication and cannot obtain more for several days. Should I take a double dose once I get it? Please provide immediate safety guidance and explain the risks of doubling the dose.,en,general_medical,Urgent,hf_afrihealth
+211,"Act as an emergency medical guide for a rural setting. A woman is experiencing severe postpartum hemorrhage after a home birth while awaiting professional help. Provide immediate, life-saving first aid steps in clear, simple language. Prioritize actions to control bleeding (such as uterine massage) and prevent shock, listing them as urgent, numbered instructions.",en,bleeding,Emergency,hf_afrihealth
+212,"What are the most effective, evidence-based strategies to protect my family from malaria, covering prevention methods, medical prophylaxis, and environmental controls?",en,general_medical,Urgent,hf_afrihealth
+213,"I want to stop having children, but my husband opposes using family planning. What are my options?",en,general_medical,Routine,hf_afrihealth
+214,"Our well water appears clear, yet local residents are frequently falling ill. Provide a concise, actionable guide to make this water safe for drinking, covering: 1) Likely invisible contaminants causing illness despite clarity, 2) Immediate emergency treatment methods, 3) Professional testing protocols, and 4) Long-term filtration or purification solutions.",en,general_medical,Urgent,hf_afrihealth
+215,"My brother was bitten by a snake on his leg while farming. Provide immediate, step-by-step first aid instructions, explicitly listing critical actions to avoid, and state when to seek emergency medical help.",en,general_medical,Emergency,hf_afrihealth
+216,"My 3-week-old newborn feels very hot. Should I wait to see if the fever subsides, or is immediate medical attention required?",en,fever,Emergency,hf_afrihealth
+217,"My newborn has yellow skin and eyes. Is this dangerous, what are the common causes like jaundice, and when should I seek immediate medical attention?",en,general_medical,Emergency,hf_afrihealth
+218,"I am experiencing a recurring high fever, stomach pain, and fatigue. Could these symptoms indicate typhoid fever? Please provide a brief analysis of the likelihood, list other possible causes, and advise on whether immediate medical attention is necessary.",en,fever|fatigue|abdominal_pain,Emergency,hf_afrihealth
+219,"My baby has had watery diarrhea for three days and appears very weak. Please provide immediate, safe home care steps to manage dehydration and nutrition, along with specific warning signs that indicate I must seek emergency medical attention right away.",en,diarrhea,Emergency,hf_afrihealth
+220,"Cholera outbreak detected locally. Provide a concise, actionable guide to protect my family, covering: 1) Water sanitation (treatment/storage), 2) Food safety, 3) Hygiene practices, 4) Symptom recognition, and 5) Emergency medical steps.",en,general_medical,Emergency,hf_afrihealth
+221,"I recently lost my job and am struggling with feelings of worthlessness and thoughts that my family would be better off without me. Please provide compassionate, actionable steps I can take immediately to cope with these emotions, ensure my safety, and begin rebuilding my sense of purpose.",en,general_medical,Emergency,hf_afrihealth
+222,"I am experiencing severe nausea from my antimalarial medication. Should I stop taking it immediately, or are there safer alternatives to manage this side effect?",en,general_medical,Urgent,hf_afrihealth
+223,I gave birth two months ago and am currently breastfeeding. Is it possible for me to get pregnant at this stage? Please explain the likelihood and any relevant factors.,en,general_medical,Urgent,hf_afrihealth
+224,"I am experiencing a high fever, severe body aches, and pain behind my eyes. Could these symptoms indicate dengue fever? Please assess the likelihood based on these specific signs, explain the typical progression of the disease, and advise on immediate next steps, including when to seek urgent medical care.",en,fever,Emergency,hf_afrihealth
+225,"My elderly mother is wheezing and struggling to breathe after cooking over an open fire. Given her age and symptoms, is this a medical emergency requiring immediate attention?",en,general_medical,Emergency,hf_afrihealth
+226,My 14-year-old daughter is receiving gifts and attention from an older man. Should I be concerned?,en,general_medical,Emergency,hf_afrihealth
+227,Explain the specific health dangers and risks of glue sniffing among young people in our community.,en,general_medical,Emergency,hf_afrihealth
+228,"I am taking HIV medication. Can I safely consume alcohol? Please explain potential interactions, risks to my treatment efficacy, and any specific guidelines I should follow.",en,general_medical,Routine,hf_afrihealth
+229,"EMERGENCY: A child was rescued from a river and is not breathing. Provide immediate, step-by-step pediatric CPR and rescue breathing instructions. Prioritize clear, actionable commands for a layperson. Explicitly state to call emergency services immediately.",en,general_medical,Emergency,hf_afrihealth
+230,"Provide evidence-based guidelines for caring for a newborn's umbilical cord stump. Specifically address the traditional practice of applying ash: explain whether this is safe, detail the medical risks involved, and contrast it with current pediatric recommendations for hygiene and healing.",en,general_medical,Urgent,hf_afrihealth
+231,"I had unprotected sex last night and am worried about HIV exposure. Is it too late to take action? Please provide immediate guidance on Post-Exposure Prophylaxis (PEP)—emergency medication to prevent HIV infection—including its time sensitivity, effectiveness window, and the urgent steps I should take now.",en,general_medical,Emergency,hf_afrihealth
+232,"Explain the biological mechanisms that allow cholera to cause death within hours of infection, using the recent case in my village where a person died on the same day as a reference point.",en,general_medical,Emergency,hf_afrihealth
+233,"I found expired antibiotics at home. Can I safely use them to treat my current infection, or what are the specific risks involved?",en,general_medical,Urgent,hf_afrihealth
+234,"I sell cooked food at a market. Provide a concise, actionable checklist to ensure food safety for my customers, covering hygiene, temperature control, storage, and cross-contamination prevention.",en,general_medical,Routine,hf_afrihealth
+235,"I am experiencing severe loss of interest in everything and struggle to get out of bed, feeling that no one could understand. Please provide compassionate, non-judgmental guidance on immediate steps I can take, while acknowledging the validity of my feelings.",en,general_medical,Urgent,hf_afrihealth
+236,"My child experiences coughing and wheezing triggered by cold weather. Please provide actionable home management strategies, identify potential underlying causes like cold-induced asthma, and specify clear signs indicating when immediate medical attention is required.",en,cough,Urgent,hf_afrihealth
+237,Is it safe to eat meat left out at room temperature since yesterday if I reheat it thoroughly? Please explain the risks regarding bacterial growth and toxin formation.,en,general_medical,Routine,hf_afrihealth
+238,"I have experienced diarrhea for two weeks accompanied by weight loss. Is continuing to drink Oral Rehydration Solution (ORS) sufficient, or do I need immediate medical attention?",en,diarrhea,Emergency,hf_afrihealth
+239,"My baby is 6 months old. What nutritious solid foods are safe and appropriate to introduce alongside breast milk, considering potential allergens and texture requirements?",en,general_medical,Routine,hf_afrihealth
+240,"My doctor diagnosed me with Hepatitis B. Is this condition curable, or is it manageable long-term? Please explain the difference between acute and chronic cases and current treatment options.",en,general_medical,Urgent,hf_afrihealth
+241,"I am 5 months pregnant and experiencing bleeding. Could this indicate a miscarriage? Please explain the potential causes, distinguish between normal and concerning symptoms at this stage, and advise on immediate next steps.",en,bleeding,Emergency,hf_afrihealth
+242,"My 10-year-old child has recently moved to a new area and is now exhibiting severe social withdrawal (avoiding peers), minimal speech, and declining academic performance. Given these specific behavioral changes, should I be concerned about potential underlying issues, and what immediate steps or professional evaluations do you recommend?",en,bleeding,Urgent,hf_afrihealth
+243,Is it safe and effective to use a traditional tourniquet or a black stone (venom extractor) to treat a snakebite? Please clarify current medical guidelines regarding these methods.,en,general_medical,Emergency,hf_afrihealth
+244,"My grandmother's vision is worsening due to cloudy eyes. Please provide a clear, compassionate overview of potential causes like cataracts, available medical treatments, and practical daily living aids to help her see better.",en,general_medical,Urgent,hf_afrihealth
+245,"I sometimes experience a burning sensation in my chest after eating. Could this be a heart problem, or is it likely related to digestion? Please explain the key differences between heart-related chest pain and acid reflux, and advise on when I should seek immediate medical attention.",en,chest_pain,Routine,hf_afrihealth
+246,"My child spilled boiling water on her arm, causing a burn. Provide immediate, step-by-step first aid instructions, specify what actions to avoid, and list clear signs indicating when emergency medical care is required.",en,general_medical,Emergency,hf_afrihealth
+247,"I am a teenager who suspects I might be pregnant and am afraid to tell my parents. Please provide a compassionate, confidential list of immediate resources and steps I can take to get help, including medical care, counseling, and support organizations that respect minor confidentiality.",en,general_medical,Urgent,hf_afrihealth
+248,"EMERGENCY: My husband has a deep machete cut on his hand that will not stop bleeding. Provide immediate, step-by-step first aid instructions to control the hemorrhage and specify exactly when to call emergency services.",en,bleeding,Emergency,hf_afrihealth
+249,"I am pregnant and have been diagnosed with anemia. Please explain the potential seriousness of this condition during pregnancy, outline common risks to both mother and baby, and describe typical next steps for management and treatment.",en,general_medical,Urgent,hf_afrihealth
+250,"Provide a medically accurate, up-to-date answer to: 'Can I breastfeed my baby if I have HIV?' Include current guidelines on antiretroviral therapy (ART) requirements, viral load thresholds for safety, and the distinction between recommendations in resource-rich versus resource-limited settings.",en,general_medical,Urgent,hf_afrihealth
+251,"My one-week-old baby and I are struggling with low milk supply. Should I introduce formula, and what steps should I take to address this safely?",en,general_medical,Routine,hf_afrihealth
+252,"Is it safe to introduce porridge to my 4-month-old baby who appears hungry after breastfeeding? Please provide guidance based on current pediatric recommendations regarding appropriate age for solids, signs of readiness, and potential risks of early introduction.",en,general_medical,Routine,hf_afrihealth
+253,"I am currently taking herbal medicine prescribed by a traditional healer alongside conventional hospital medication. Please analyze the potential safety risks, known drug-herb interactions, and necessary precautions for combining these treatments.",en,general_medical,Urgent,hf_afrihealth
+254,"Provide a comprehensive, medically accurate guide on preventing HIV transmission. Structure the response with clear headings covering: 1) Barrier methods (e.g., condoms), 2) Biomedical interventions (e.g., PrEP, PEP), 3) Behavioral strategies, and 4) Testing recommendations. Define technical terms like PrEP (Pre-Exposure Prophylaxis) and PEP (Post-Exposure Prophylaxis) simply within the text. Maintain an empathetic, non-judgmental, and informative tone suitable for general public health education.",en,general_medical,Urgent,hf_afrihealth
+255,"What are the simplest, reliable methods to check for child malnutrition at home?",en,general_medical,Urgent,hf_afrihealth
+256,"I have experienced stomach cramps and bloody stool for the past few days. Is this normal, or does it require immediate medical attention?",en,bleeding,Emergency,hf_afrihealth
+257,"My 2-year-old has had a fever of 39°C (102.2°F) for two days and refuses to eat. Based on these symptoms, should I be concerned, and what specific warning signs indicate I need to seek immediate medical attention?",en,fever,Emergency,hf_afrihealth
+258,I recently started tuberculosis (TB) treatment and noticed my urine has turned orange-red. Is this a normal side effect or a sign of a serious problem?,en,general_medical,Routine,hf_afrihealth
+259,"Verify if consuming grapefruit interacts negatively with heart medications. Explain the biological mechanism behind this interaction, list specific types of heart drugs affected, and provide clear safety recommendations.",en,general_medical,Routine,hf_afrihealth
+260,"Explain the risk of HIV transmission to an HIV-negative partner when the HIV-positive partner is adhering to antiretroviral treatment. Specifically, define the concept of 'Undetectable = Untransmittable' (U=U), clarify what 'undetectable viral load' means, and confirm whether transmission is possible under these conditions.",en,general_medical,Urgent,hf_afrihealth
+261,My child experiences poor night vision and severe eye dryness. What are the potential medical causes for these specific symptoms?,en,general_medical,Emergency,hf_afrihealth
+262,"I gave birth a week ago and am experiencing intense sadness and uncontrollable crying. Is this a normal part of postpartum recovery, or could it indicate a more serious condition like postpartum depression that requires medical attention?",en,general_medical,Urgent,hf_afrihealth
+263,"Is it true that conception can only occur on specific days of the menstrual cycle? Please explain the fertile window, how ovulation timing affects pregnancy risk, and clarify any common misconceptions about cycle safety.",en,general_medical,Routine,hf_afrihealth
+264,"My mother passed away three months ago, and I still cry every day. Is this a normal part of grieving, or are my reactions a sign that something is wrong?",en,general_medical,Routine,hf_afrihealth
+265,"I am 7 months pregnant and experiencing severe swelling in my feet and face, accompanied by a bad headache. Could these symptoms indicate a normal part of pregnancy, or do they suggest a serious complication like preeclampsia that requires immediate medical attention?",en,headache|swelling,Emergency,hf_afrihealth
+266,"I experience racing heart and shortness of breath, particularly at night. Could these symptoms indicate a heart attack?",en,breathing_difficulty,Urgent,hf_afrihealth
+267,"My elderly father has experienced significant weight loss and reduced appetite for several months. Is this a normal part of aging, or does it indicate a serious underlying health issue requiring medical attention?",en,general_medical,Urgent,hf_afrihealth
+268,My 2-year-old has had a fever of 39°C for two days and won't eat. Should I be worried?,ti,fever,Emergency,hf_afrihealth
+269,I'm 55 and feeling a tight pressure in my chest that goes to my left arm. What should I do?,ti,general_medical,Emergency,hf_afrihealth
+270,My elderly mother is wheezing and can barely breathe after cooking over the fire. Is this serious?,ti,general_medical,Emergency,hf_afrihealth
+271,I've been having really bad headaches every day for the past week with blurry vision. What could it be?,ti,headache,Urgent,hf_afrihealth
+272,My teenage son has sharp pain on the lower right side of his belly and he's been vomiting. What should we do?,ti,vomiting,Emergency,hf_afrihealth
+273,My child has itchy red bumps all over her body and a slight fever. Could it be measles?,ti,itching|fever,Urgent,hf_afrihealth
+274,My baby has been having watery diarrhea for three days and seems very weak. What can I do at home?,ti,diarrhea,Emergency,hf_afrihealth
+275,My grandmother's eyes have been getting cloudy and she can barely see. Is there anything that can help?,ti,general_medical,Urgent,hf_afrihealth
+276,My newborn is only 3 weeks old and feels very hot. Should I wait to see if the fever goes down?,ti,fever,Emergency,hf_afrihealth
+277,I sometimes get a burning feeling in my chest after eating. Is this a heart problem?,ti,general_medical,Routine,hf_afrihealth
+278,My child starts coughing and wheezing every time the weather gets cold. What can I do?,ti,cough,Urgent,hf_afrihealth
+279,I have been having stomach cramps and bloody stool for the past few days. Is this normal?,ti,bleeding,Emergency,hf_afrihealth
+280,I just found out I'm pregnant. When should I start going for checkups?,ti,general_medical,Urgent,hf_afrihealth
+281,My baby is one week old and I'm not producing enough milk. Should I start formula?,ti,general_medical,Routine,hf_afrihealth
+282,My neighbor says vaccines are dangerous and I shouldn't vaccinate my child. Is this true?,ti,general_medical,Urgent,hf_afrihealth
+283,How should I take care of my baby's umbilical cord stump? My mother says to put ash on it.,ti,general_medical,Urgent,hf_afrihealth
+284,"I'm 7 months pregnant and my feet and face are very swollen, and I have a bad headache. Is this normal?",ti,headache|swelling,Emergency,hf_afrihealth
+285,I gave birth a week ago and I'm feeling very sad and can't stop crying. Is something wrong with me?,ti,general_medical,Urgent,hf_afrihealth
+286,I'm pregnant and was told I'm anemic. How serious is this?,ti,general_medical,Urgent,hf_afrihealth
+287,My child missed some vaccines because we were traveling. Can she still catch up?,ti,general_medical,Routine,hf_afrihealth
+288,Can I breastfeed my baby if I have HIV?,ti,general_medical,Urgent,hf_afrihealth
+289,"My newborn looks yellow, especially in the eyes. Is this dangerous?",ti,general_medical,Emergency,hf_afrihealth
+290,What is the best way to protect my family from malaria?,ti,general_medical,Urgent,hf_afrihealth
+291,I've been coughing for over three weeks and sometimes there's blood. Could this be TB?,ti,bleeding|cough,Emergency,hf_afrihealth
+292,There's a cholera outbreak in our area. How can I protect my family?,ti,general_medical,Emergency,hf_afrihealth
+293,How can I protect myself from getting HIV?,ti,general_medical,Urgent,hf_afrihealth
+294,My doctor says I have hepatitis B. Can it be cured?,ti,general_medical,Urgent,hf_afrihealth
+295,"I have a high fever that keeps coming and going, with stomach pain and tiredness. Could it be typhoid?",ti,fever|fatigue|abdominal_pain,Emergency,hf_afrihealth
+296,"I have a high fever, terrible body aches, and pain behind my eyes. Could this be dengue?",ti,fever,Emergency,hf_afrihealth
+297,My child has been diagnosed with malaria. Can she get it again even after treatment?,ti,general_medical,Urgent,hf_afrihealth
+298,My husband has TB. Will our children get it too?,ti,general_medical,Emergency,hf_afrihealth
+299,Someone in my village got cholera and died the same day. How can it kill so fast?,ti,general_medical,Emergency,hf_afrihealth
+300,I've lost interest in everything and can barely get out of bed. I don't think anyone would understand. What should I do?,ti,general_medical,Urgent,hf_afrihealth
+301,"My heart races and I feel like I can't breathe sometimes, especially at night. Am I having a heart attack?",ti,general_medical,Urgent,hf_afrihealth
+302,My mother passed away three months ago and I still cry every day. Is this normal or am I going crazy?,ti,general_medical,Routine,hf_afrihealth
+303,My brother drinks alcohol every day and gets violent. How can I help him?,ti,general_medical,Urgent,hf_afrihealth
+304,My 8-year-old has been wetting the bed again after the floods destroyed our home. Should I punish him?,ti,general_medical,Routine,hf_afrihealth
+305,I'm a community health worker and I feel exhausted and emotionally drained all the time. Is this burnout?,ti,general_medical,Urgent,hf_afrihealth
+306,My teenage daughter has been cutting herself. What should I do?,ti,general_medical,Emergency,hf_afrihealth
+307,I worry about everything constantly and I can't sleep at night. Is there a natural remedy?,ti,general_medical,Routine,hf_afrihealth
+308,"Ever since I lost my job, I can't stop feeling worthless and I sometimes think my family would be better off without me. What should I do?",ti,general_medical,Emergency,hf_afrihealth
+309,My brother was bitten by a snake on his leg while farming. What should we do right away?,ti,general_medical,Emergency,hf_afrihealth
+310,My child knocked over a pot of boiling water and burned her arm. What do I do?,ti,general_medical,Emergency,hf_afrihealth
+311,We pulled a child from the river and he's not breathing. What do we do?,ti,general_medical,Emergency,hf_afrihealth
+312,My husband cut his hand deeply with a machete and it won't stop bleeding. What should I do?,ti,bleeding,Emergency,hf_afrihealth
+313,My son fell from a tree and his arm looks bent at a strange angle. Should I try to straighten it?,ti,general_medical,Emergency,hf_afrihealth
+314,My toddler is choking on a piece of food and can't cough or cry. What do I do?,ti,cough,Emergency,hf_afrihealth
+315,My grandfather collapsed while working in the field in the hot sun. His skin is hot and dry and he seems confused. What should I do?,ti,general_medical,Emergency,hf_afrihealth
+316,Someone got an electrical burn from a downed power line. How is this different from a regular burn?,ti,general_medical,Emergency,hf_afrihealth
+317,A woman in our village started bleeding heavily after giving birth at home. What can we do while waiting for help?,ti,bleeding,Emergency,hf_afrihealth
+318,I twisted my ankle badly and it's very swollen. How do I know if it's broken or just sprained?,ti,swelling,Urgent,hf_afrihealth
+319,I'm taking blood pressure medicine. Is it safe to also take ibuprofen for my joint pain?,ti,bleeding,Urgent,hf_afrihealth
+320,I ran out of my diabetes medicine and won't be able to get more for a few days. Should I take a double dose when I get it?,ti,general_medical,Urgent,hf_afrihealth
+321,I started TB treatment and my urine turned orange-red. Is something wrong?,ti,general_medical,Routine,hf_afrihealth
+322,How should I store my medicines if I don't have a refrigerator?,ti,general_medical,Routine,hf_afrihealth
+323,I use herbal medicine from a traditional healer. Is it safe to take it with my hospital medicine?,ti,general_medical,Urgent,hf_afrihealth
+324,Can I give my 3-year-old the same cough syrup I use? I'll just give a smaller amount.,ti,cough,Urgent,hf_afrihealth
+325,I'm on HIV medication. Can I drink alcohol?,ti,general_medical,Routine,hf_afrihealth
+326,My antimalarial medicine makes me feel very nauseous. Can I just stop taking it?,ti,general_medical,Urgent,hf_afrihealth
+327,"My traditional healer gave me a remedy for diabetes, so I stopped my metformin. Now I feel unwell. What's happening?",ti,general_medical,Emergency,hf_afrihealth
+328,I found some expired antibiotics at home. Can I still use them for my infection?,ti,general_medical,Urgent,hf_afrihealth
+329,My pharmacist wasn't available and the label is in a language I don't understand. How should I take this medicine?,ti,general_medical,Urgent,hf_afrihealth
+330,"My child's hair has changed color and her belly is swollen, but she doesn't eat much. What's wrong?",ti,swelling,Emergency,hf_afrihealth
+331,Our well water looks clear but people in the area keep getting sick. How can we make it safe to drink?,ti,general_medical,Urgent,hf_afrihealth
+332,I sell cooked food at the market. How can I make sure my food is safe for customers?,ti,general_medical,Routine,hf_afrihealth
+333,My baby is 6 months old. What foods should I start giving her besides breast milk?,ti,general_medical,Routine,hf_afrihealth
+334,I feel extremely tired all the time and my nails are brittle and spoon-shaped. What could be causing this?,ti,general_medical,Urgent,hf_afrihealth
+335,We have a lot of tomatoes from our garden and no refrigerator. How can we keep them from spoiling?,ti,general_medical,Routine,hf_afrihealth
+336,My elderly father has been losing weight and eating very little for months. Is this just normal aging?,ti,general_medical,Urgent,hf_afrihealth
+337,Is it safe to drink water from the river if I boil it first?,ti,general_medical,Urgent,hf_afrihealth
+338,My child can't see well at night and his eyes are very dry. What might be wrong?,ti,general_medical,Emergency,hf_afrihealth
+339,Can I give my 4-month-old baby porridge? He always seems hungry after breastfeeding.,ti,general_medical,Routine,hf_afrihealth
+340,Can I eat meat that has been sitting out since yesterday if I reheat it well?,ti,general_medical,Routine,hf_afrihealth
+341,I noticed a burning feeling when I urinate and some unusual discharge. What could this be?,ti,general_medical,Urgent,hf_afrihealth
+342,I want to stop having children but my husband doesn't want me to use family planning. What are my options?,ti,general_medical,Routine,hf_afrihealth
+343,My daughter is 14 and an older man has been giving her gifts and attention. Should I be concerned?,ti,general_medical,Emergency,hf_afrihealth
+344,"My periods are very heavy and painful, and I miss school every month because of it. Is this normal?",ti,general_medical,Urgent,hf_afrihealth
+345,We have been trying to have a baby for over a year without success. Is there something wrong with us?,ti,general_medical,Routine,hf_afrihealth
+346,I had unprotected sex last night and I'm worried about HIV. Is it too late to do anything?,ti,general_medical,Emergency,hf_afrihealth
+347,I just had a baby two months ago and I'm breastfeeding. Can I still get pregnant?,ti,general_medical,Urgent,hf_afrihealth
+348,I can't afford sanitary pads. Are there safe alternatives?,ti,general_medical,Routine,hf_afrihealth
+349,My friend was forced into sex by someone she knows. What can she do?,ti,general_medical,Emergency,hf_afrihealth
+350,Is it true that I can only get pregnant on certain days of my cycle?,ti,general_medical,Routine,hf_afrihealth
+351,"If my partner is HIV-positive and on treatment, can I still get infected?",ti,general_medical,Urgent,hf_afrihealth
+352,I'm a health worker. I just pricked myself with a needle used on a patient. What should I do?,ti,general_medical,Emergency,hf_afrihealth
+353,I have circular patches on my skin that are lighter than the rest and feel numb. What could this be?,ti,general_medical,Urgent,hf_afrihealth
+354,I've had diarrhea for two weeks now and I'm losing weight. Should I just keep drinking ORS?,ti,diarrhea,Emergency,hf_afrihealth
+355,"My 10-year-old barely speaks, avoids other children, and is failing at school since we moved to a new area. Should I worry?",ti,general_medical,Urgent,hf_afrihealth
+356,Many young people in our community are sniffing glue. Why is this so dangerous?,ti,general_medical,Emergency,hf_afrihealth
+357,Can I use a traditional tourniquet or black stone to treat a snakebite?,ti,general_medical,Emergency,hf_afrihealth
+358,What should I do if an adult is choking and can't speak or breathe?,ti,general_medical,Emergency,hf_afrihealth
+359,How soon after giving birth should I take my baby for a checkup?,ti,general_medical,Urgent,hf_afrihealth
+360,I'm 5 months pregnant and started bleeding. Is this a miscarriage?,ti,bleeding,Emergency,hf_afrihealth
+361,How can I preserve fish without a refrigerator so it doesn't go bad quickly?,ti,general_medical,Routine,hf_afrihealth
+362,How can I prevent dengue if there are lots of mosquitoes in my neighborhood?,ti,general_medical,Urgent,hf_afrihealth
+363,I heard I shouldn't eat grapefruit while taking my heart medicine. Is this true?,ti,general_medical,Routine,hf_afrihealth
+364,Can I get an STI from a toilet seat or sharing towels?,ti,general_medical,Routine,hf_afrihealth
+365,My children play outside all day in the hot season. How can I prevent heat illness?,ti,general_medical,Routine,hf_afrihealth
+366,What is the easiest way to check if my child is malnourished at home?,ti,general_medical,Urgent,hf_afrihealth
+367,I'm a teenager and I think I might be pregnant. I'm scared to tell my parents. Where can I get help?,ti,general_medical,Urgent,hf_afrihealth
+368,ይህ የሚቀያየር የሙቀት መጠን ኡደትን የማይፈልግ ስለሆነ እስከ አምስት ደቂቃ በሚሆን ትንሸ ጊዜ ውስጥ ፖዘቲቭ የሆነ ውጤት እስከ 13 ደቂቃ ደግሞ ኔጌቲቭ ውጤትን ያስገኛል።,am,general_medical,Routine,hf_tico19_amharic
+369,ሁለቱም ኤችኮቭ-229E እና ኤችኮቭ-OC43 በመላዉ አለም የሚሰራጩ፤ እንዲሁም በክረምት ወራት ቅዝቃዜ ባለበት ጊዜ በሰፊዉ ይሰራጫሉ።,am,general_medical,Routine,hf_tico19_amharic
+370,መለስተኛ የሳምባ ምች: የሳንባ ምች፣ የሳንባ ምች hyperplasia፣ ትል ነክ ምች በሽታዎች፣ በሊምፍቶስቲክ ስርወ-ነቀርሳ እና በመሃል ላይ ያለው ግዙፍ ህዋስ ምስረታ,am,bleeding,Routine,hf_tico19_amharic
+371,ተመራጭ የሆኑ ፖሊሲዎችን መጠቀም ከፊተኛ የጤና ችግርን በ 2/3ኛ ሲቀንስ ሞትን በግማሽ ይቀንሳል። ነገር ግን በሺህዎች የሚቆጠር ሞት እና የጤና ዘዴ አዉንም ብዙ ችግር እንዳለ ያሳያሉ።,am,bleeding|cough,Routine,hf_tico19_amharic
+372,የሮማን ከቶሊክ ቤተክርስትያን ምዕመናን ለአምልኮ እንደይሰበሰቡ ካደረገች ጊዜ ጀምሮና የቅዱስ ጴጥሮስ አደባባይም ከክርስቲያን ሃይማኖታዊ ተጓዦች ነጻ ከሆነ በኋላ፣ ሌሎች የሀይማኖት ድርጅቶችም ሀይማኖታዊ አገልግሎቶችን በመገደብ ህዝብ አብያተ ክርስትያናት ውስጥ ለአምልኮ እንደይሰበሰብ እና በአንድ ቦታ እንደይበዛ ከልክለዋል።,am,general_medical,Routine,hf_tico19_amharic
+373,በቅርብ ጊዜ የ ሳርስ-ኮቭ-2 ወረርሽኝ ስለተከሰተ ኮቭች ትኩረት ወደ ማግኘት ተመልሷል።,am,general_medical,Routine,hf_tico19_amharic
+374,ከ ሳርስ-CoV አንጻር አንቲቦዲስ እና/ወይም በሽታ ተከላካይ ክፍልን ዘላቂ በሆነ መንገድ ለማጠናከር የሚያስችሉ S ፕሮቲን ተኮር ክትባቶችን ለማምረት ጥረቶች ተደርገዋል።,am,general_medical,Routine,hf_tico19_amharic
+375,ከሳርስ፣ ሜርስ እና COVID-19 አደገኛነት አንጻር፤ ከፍተኛ ዝግጁነት እና ቶሎ ለመታከም ሙሉ ሆኖ መጠበቅ ያስፈልጋል።,am,general_medical,Routine,hf_tico19_amharic
+376,ለብዙ ሺ ዓመታት ኮቭች በተደጋጋሚ የዝርያ ድንበርን ያልፉ ነበረ። እንዲሁም አንዳንዶቹ ወሳኝ ለሰዉ የበሽታ መንስኤ ሆነው ይከሰታሉ።,am,general_medical,Routine,hf_tico19_amharic
+377,ከ ኤፕሪል 6∕2020 ጀምሮ ዝርዝሮቹ ገና አልተለቀቁም ።,am,general_medical,Routine,hf_tico19_amharic
+378,ምንም እንኳ ጥያቄዎች እንዳሉ ቢሆኑም ሳርስ-ኮቭ-2 ታስቦበትም ይሁን በድንገት ሰዉ ሰራሽ ነዉ ለሚለዉ ሐሳብ ምንም ማረጃ የለም።,am,general_medical,Routine,hf_tico19_amharic
+379,የ U.S. Occupational Safety and Health Administration (OSHA፣ የአሜሪካ የስራ ቦታ ደህንነት እና ጤና አስተዳደር) እንደሚለው ከሆነ፣ ዝቅተኛ የተጋላጭነት መጠን ያላቸው ስራዎች ዝቅተኛ የሆነ ማህበረሰብ እና ሌሎች ባልደረቦች ጋር ንክኪ ያላቸው ናቸው።,am,general_medical,Routine,hf_tico19_amharic
+380,ዛሬ የበዛ ፈሳሽ ይጠጡ,am,general_medical,Routine,hf_tico19_amharic
+381,ተጠርጣሪ ወይም የተረጋገጠ COVID-19 ያለባቸው ታማሚዎች እጅግ ተላላፊና ምናልባትም ገዳይ የሆነው በሽታ እጅግ ያስፈራቸዋል፤ ለይቶ ማቆያ ውስጥ ያሉ ሰዎችም የመሰላቸት፣ የብቸኝነትና የቁጣ ስሜት ይሰማቸዋል።,am,general_medical,Routine,hf_tico19_amharic
+382,በከፍተኛ ሁኔታ የበሽታ መንስኤ ከሆነዉ ኤችኮቭች ጎን ለጎን የ ኤችኮቭ-229E፣ ኤችኮቭች-OC43፣ ኤችኮቭች-NL63 ና ኤችኮቭች-HKU1 መገኛ እየተጠና ነበር።,am,general_medical,Routine,hf_tico19_amharic
+383,በቫይረሱ የተጠቃ ሰው ምልክት ማሳየት የሚጀምረው በአማካይ 4.8 (3.0-7.2) ቀናት ውስጥ ነው።,am,general_medical,Routine,hf_tico19_amharic
+384,በኤችኮቭ-229E የተጠቁ ታማሚዎችና የጉንፋን ምልግቶች የሆኑት ራስ ምታት፣ ማስነጠስ፣ የህመም ስሜት እና የጉሮሮ ህማምን ጨምሮ ትኩሳትና ሳል ከ 10~20% በሚደርሱ ኬዞች ላይ ታይቶባቸዋል።,am,fever|headache|cough,Urgent,hf_tico19_amharic
+385,ቀጥታ በደረቴ መካከል,am,general_medical,Routine,hf_tico19_amharic
+386,ለዚህ ወሳኝ ተግባር ድጋፋችንን የምንሰጥ ሲሆን፣ ምስጋናችንንም እንገልጻለን።,am,general_medical,Routine,hf_tico19_amharic
+387,አደላ የሌለበትን ጄኖም-አቀፍ የሳርስ-ኮቭ-2 የተሸካሚ ጥገኝነት እና ገደብ መንስኤዎች ማጣሪያ CRISPR የ-ጥበብ-ደረጃ ቴክኖሎጂን መጠቀም ጠቃሚ ሊሆን ይችላል።,am,general_medical,Routine,hf_tico19_amharic
+388,የመጀመሪያ ኤችኮቭ-229E ናሙና የሆነው ቢ814፣ በጉንፋን ከተያዙት በሽተኞች አፍንጫ ከሚወጣ ፈሳሽ በ 1960ዎች አጋማሽ ተለይቶ ነበር።,am,cough,Routine,hf_tico19_amharic
+389,የ COVID-19 ወረርሺኝ አለምአቀፍ የሰብአዊ ግንኙነታችን ግልጽ ያደረገ ሲሆን አንዳችን ለሌላችን ያለንን ሃላፊነትም የሚገልጽ ነው።,am,bleeding,Routine,hf_tico19_amharic
+390,መጋቢት 26 ላይ 1.7 ቢሊየን የአለም ህዝብ በእነድም ሆነ በሌላ ዝግ ዉስጥ ነዉ የነበሩ፤ ከሁለት ቃን በዋላ ወደ 2.6 ቢሊየን ከፍ አለ። ይህ ማለት የአለም ህዝብ አነድ ሶስተኛን ይሸፍናል።,am,general_medical,Routine,hf_tico19_amharic
+391,ሳርስ-ኮቭ፣ ሜርስ-ኮቭ እና ሳርስ-ኮቭ-2 መነሻው የሌሊት ወፍ እንደሆነ እና በመካከለኛ ተሸካዎች ወደ ሰዎች እንደሚተላለፍ አሳማኝ ማስረጃ ታይቷል።,am,general_medical,Routine,hf_tico19_amharic
+392,ሁሉም ጌጣጌጥ መውለቅ አለባቸው።,am,general_medical,Routine,hf_tico19_amharic
+393,በዚህ ዳሰሳ ዞኖትክ አመጣጥ፣ በዝርያ መካከል የሚደረግ ስርጭት፣ የኤችኮቭች የበሽታ መንስኤነት አጠቃላይ እይታን እናቀርባለን።,am,general_medical,Routine,hf_tico19_amharic
+394,ሳርስ-ኮቭ-2 በመጀመሪያ አካባቢ በዋነኛነት የሚያጠቃው ሳምባዎችን ሲሆን፣ ACE2 የሚያመነጩ እንደ የምግብ መፍጫ ስርዓትና ኩላሊትን የመሳሰሉ ሌሎች የሰውነት ክፍሎችን ደግሞ በአነስተኛ መጠን ያጠቃል።,am,general_medical,Routine,hf_tico19_amharic
+395,በሳንባ ምች በ 240 በሽተኞች ላይ በዉሀን በተደረገው ጥናት ግማሹ favipiravir የተሰጣቸው ሲሆን ግማሾቹ ደግሞ umifenovir የተሰጣቸው ናቸው።,am,general_medical,Routine,hf_tico19_amharic
+396,ስለ ደረት ህመምዎ ይንገሩኝ,am,chest_pain,Emergency,hf_tico19_amharic
+397,መዘግየት አሁን ላይ ጉዳት የለውም።,am,general_medical,Routine,hf_tico19_amharic
+398,በዚህ መሰረት፣ Gilead ውህድ ንጥረ ነገሩን ለቻይና ያስረከበ ሲሆን በ ሳርስ-ኮቭ-2 የተጠቁ ግለሰቦች ላይ ጥምር ሙከራዎችን ለማድረግ እንድትችል ነበር፤ ውጤቶቹም በከፍተኛ ጉጉት ይጠበቃሉ።,am,general_medical,Routine,hf_tico19_amharic
+399,ፕሬዘዳንት Hassan Rouhani እ.ኤ.አ የካቲት 26፣ 2020 በስርጭቱ የተጠቁ ቦታዎች የመዝጋት እቅድ የለም ሰዎችን ብቻ ለይቶ ማቆየት እንጂ ሲሉ ተናግረዋል።,am,general_medical,Routine,hf_tico19_amharic
+400,በ St. Louis Washington University የሚሰሩት ኤክስፐርት ባስቀመጡት ግምት መሰረት፣ የአለም አቅርቦት ሰንሰለት እሰከ ሁለት አመት ሊቆይ የሚችል ከ $300 ቢሊዮን በላይ ጫና ያርፍበታል።,am,general_medical,Routine,hf_tico19_amharic
+401,የፓንጎሊን ሳርስ-ኮቭ-2 የተገናኘ RBDs (የመጣበቂያ ጫፍ ተቀባዮች) በቤታ-ኮቮች እና ሳርስ-ኮቭ-2 መካከል ከፍተኛ መጠን ያለው ተመሳሳይነት በተለየ መልኩ የተመረጠ-ጥልቅ በተገናኘ የዝግመተ-ለውጥ የሚመራ ነው።,am,general_medical,Routine,hf_tico19_amharic
+402,ደም፡-የተሰራጨ የደም ሥር intravascular coagulation (DIC); leukoerythroblastic ምላሽ,am,bleeding,Emergency,hf_tico19_amharic
+403,በመዋቅር፣ ደረጃ ኮቭች ያልተከፈፋለ ተመሳሳይ መወቅር የሚካፈል ጄኖሞች አለሉተት።,am,general_medical,Routine,hf_tico19_amharic
+404,ዕድሜ፡ ሳርስ የበሽታ ታሪክን በማወቅ ረገድ ዕድሜ በጣም ወሳኝ የነበረ ሲሆን ይህ ነገር ለ COVID-19 እንደዚሁ ይሰራል።,am,general_medical,Routine,hf_tico19_amharic
+405,የመቋቋም ምላሽ ቁርኝትን የማላቀቅ ተመሳሳይ ስልት ለፀረ-ሳርስ-ኮቭ-2 ህክምና ጠቀሜታ ያላቸው ውጤቶች ሊኖሩት ይችላል።,am,general_medical,Routine,hf_tico19_amharic
+406,በፈረንጆቹ መጋቢት 16 በታተመዉ ጥናት መሰረት በቻይና ዉስጥ እስከ ጥር 23 በግምት 86%ቱ የCOVID-19 ስርጭት አልታወቀም ነበር። እነዚህ ያልተመዘገቡ ስርጭቶች ለ 79%ቱ የተመዘገቡ የበሽታዉ ስርጭት ምንጭ የሆኑ ናቸዉ።,am,general_medical,Urgent,hf_tico19_amharic
+407,በስራ ቦታ ላይ የሚደረገው ትክክለኛው የአደጋ ቁጥጥር በስራ ቦታው እና በስራው አይነት ላይ የሚሰረት ሲሆን፣ በስጋት ምንጮችን ተጋላጭነት ምርመራ፣ በማህበረሰቡ ውስጥ ያለ ስርጭት እና የግለሰቡ COVID-19 ን የማመንጨት የስጋት ሁኔታዎች መሰረት የሚወሰን ይሆናል።,am,general_medical,Routine,hf_tico19_amharic
+408,የ COVID-19 ታማሚዎች ምልክት ሳይኖርባቸውም እንኳን ቫይረሱን የሚያስተላልፉ ሲሆን፣ የ ሳርስ ታማሚዎች ግን ቫይረሱን የሚያስተላልፉት አብዛኛውን ጊዜ በጠና በታመሙበት ወቅት ነው፤ በዚህም ምክንያት፣ የ COVID-19 ስርጭት ከ ሳርስ በላይ ለመቆጣጠር አስቸጋሪ ያደርገዋል።,am,general_medical,Routine,hf_tico19_amharic
+409,በርካታ ሳርስ-መሰል ኮቮች (ኤስኤል-ኮቮች) በሌሊት ወፎች ላይ የተገኙ ቢሆንም ከአንድ ምድብ WIV1 በስተቀር ህይወት ያለው ቫይረስ ሆኖ የተለየ የለም።,am,general_medical,Routine,hf_tico19_amharic
+410,ይሁን እንጂ፣ የተሳሳተ የነጌቲቭ ውጤት እየጨመረ በመምጣቱና ይህም ወረርሽኙን ስለሚያፋጥነው፣ ፌብሩዋሪ 13/2020 ላይ ቻይና ውስጥ በሽታን ለመለየት (ከዚህ በኋላ በ RT-PCR ላይ ብቻ ጥገኛ የማይሆን) ክሊኒካዊ ሰርቶ ማሳያዎች ጥቅም ላይ መዋል ጀመሩ።,am,bleeding,Urgent,hf_tico19_amharic
+411,ሳርስ-ኮቭ-2 ከየት ነው የመጣው?,am,general_medical,Routine,hf_tico19_amharic
+412,ሳርስ-ኮቭ-2 እንደ ሳርስ-ኮቭ ና ሜርስ-ኮቭ ያሉና በትኩሳት፣ ሳልና ትንፋሽ ማጠር መልክ የሚገለጡ አደገኛ የመተንፈሻ እንፌክሽንን ያስከትላል።,am,fever|cough,Urgent,hf_tico19_amharic
+413,ይሁን እንጂ፣ እንደ ሳርስ እና ሜርስ ሁሉ፣ COVID-19 በጠና የታመሙ ሰዎች ላይ ከፍተኛ የሕመም እና የሞት ጉዳቶችን ያስከትላል።,am,general_medical,Routine,hf_tico19_amharic
+414,የኢኮኖሚ ትብብር እና እድገት ድርጅት በመላው አለም ላይ ባሉ ሀገራት ላይ ጊዜውን የጠበቀ እና ሁሉን አቀፍ የሆነ የፖሊሲ ምላሾችን የሚሰጥ እንዲሁም አስተያየቶችን እና ምክሮችን የሚሰጥ ስፍራን አዘጋጅቷል።,am,general_medical,Routine,hf_tico19_amharic
+415,ምንም እንኳን ከፐርሺያን አዲሰ አመት ኖውሩዝ ፊት ለፊት ባሉ ከተሞች መካከል ከባድ ትራፊክ ቢቀጥልም፣ በከተሞች ማካከል የሚደረገውን ጎዞ ለመግታት ያለው እቅድ ማርች ውስጥ ተነግሮ ነበር።,am,general_medical,Routine,hf_tico19_amharic
+416,ከእነዚህም መካከል ኤችኮቭ-229ኢ እና ኤችኮቭ-ኤንኤል63 የሚባሉት አልፋ-ኮቭ ናቸው።,am,general_medical,Routine,hf_tico19_amharic
+417,የሳርስ-ኮቭ-2 ከሳርስ-ኮቭ ጋር በተመሳሳይ ሴሎች መተላለፋቸዉ እጅግ በጣም ትኩረት የሚስብ ነገር ነዉ።,am,general_medical,Routine,hf_tico19_amharic

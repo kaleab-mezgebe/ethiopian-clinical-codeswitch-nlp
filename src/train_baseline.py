@@ -11,7 +11,7 @@ from sklearn.pipeline import Pipeline
 from normalizer import clean_text, normalize_for_model
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT / "data" / "symptoms_codeswitch.csv"
+DATA_PATH = ROOT / "data" / "symptoms_codeswitch_combined.csv"
 MODEL_PATH = ROOT / "models" / "triage_pipeline.joblib"
 REPORT_FIG = ROOT / "reports" / "evaluation_summary.png"
 

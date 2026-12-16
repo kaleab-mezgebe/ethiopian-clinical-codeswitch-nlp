@@ -8,7 +8,7 @@ import pandas as pd
 from normalizer import clean_text
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT / "data" / "symptoms_codeswitch.csv"
+DATA_PATH = ROOT / "data" / "symptoms_codeswitch_combined.csv"
 FIG_PATH = ROOT / "reports" / "corpus_stats.png"
 
 GEEZ_RE = re.compile(r"[\u1200-\u137F]")
