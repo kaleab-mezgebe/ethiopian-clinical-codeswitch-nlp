@@ -1,11 +1,18 @@
+import sys
 from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
-from src.normalizer import clean_text, extract_normalized_symptoms, normalize_for_model
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import Pipeline
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+from normalizer import clean_text, extract_normalized_symptoms, normalize_for_model
+
 MODEL_PATH = ROOT / "models" / "triage_pipeline.joblib"
+DATA_PATH = ROOT / "data" / "symptoms_codeswitch_combined.csv"
 CORPUS_IMG = ROOT / "reports" / "corpus_stats.png"
 EVAL_IMG = ROOT / "reports" / "evaluation_summary.png"
 
@@ -33,7 +40,19 @@ if "symptom_input" not in st.session_state:
 
 @st.cache_resource
 def load_model():
-    return joblib.load(MODEL_PATH) if MODEL_PATH.exists() else None
+    if MODEL_PATH.exists():
+        return joblib.load(MODEL_PATH)
+    if DATA_PATH.exists():
+        df = pd.read_csv(DATA_PATH)
+        pipe = Pipeline(
+            [
+                ("tfidf", TfidfVectorizer(ngram_range=(1, 2), analyzer="char_wb", min_df=2)),
+                ("lr", LogisticRegression(max_iter=1000, class_weight="balanced", random_state=42)),
+            ]
+        )
+        pipe.fit(df["raw_text"].apply(normalize_for_model), df["urgency"])
+        return pipe
+    return None
 
 model = load_model()
 
